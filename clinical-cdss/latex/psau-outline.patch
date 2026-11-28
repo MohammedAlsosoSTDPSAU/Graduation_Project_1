@@ -1,0 +1,428 @@
+diff --git a/mainpage.tex b/mainpage.tex
+--- a/mainpage.tex
++++ b/mainpage.tex
+@@ -24,7 +24,7 @@
+ \usepackage{epstopdf}
+ 
+ %margins
+-\usepackage[top=25mm, bottom=25mm, left=25mm, right=25mm]{geometry} 
++\usepackage[top=25mm, bottom=25mm, left=25mm, right=25mm, headheight=14pt]{geometry}
+ %Line Spacing
+ \linespread{1.5} 
+ 
+@@ -35,8 +35,8 @@
+ \setlength{\parskip}{1.5ex plus 1ex minus 0.5ex} 
+ 
+ %define the project title and the short title to be used in heads
+-\def\Title{Title of the graduation Project}
+-\def\ShortTitle{Short Title of the Project}
++\def\Title{An Agentic Framework for Clinical Decision Support in Healthcare}
++\def\ShortTitle{GP1 research report outline}
+ 
+ \usepackage{fancyhdr}
+ \pagestyle{fancy}
+@@ -78,11 +78,11 @@
+ \pagenumbering{arabic}
+ \chapter{Introduction}
+ \input{Chap1_Introduction}
+-\chapter{Chapter 2 Name}
++\chapter{Background Information}
+ \input{Chap2}
+-\chapter{Chapter 3 Name}
++\chapter{LiteratureReview}
+ \input{Chap3}
+-\chapter{Chapter 4 Name}
++\chapter{System Design}
+ \input{Chap4}
+ \chapter{Conclusion}
+ \input{Conclusion}
+diff --git a/cover_page.tex b/cover_page.tex
+--- a/cover_page.tex
++++ b/cover_page.tex
+@@ -42,7 +42,8 @@
+ 
+ \begin{center}
+     {\Large\bfseries\color{psauRed}
+-    TITLE OF THE PROJECT 1\par}
++    \MakeUppercase{\Title}\par}
++    {\small\bfseries REPORT OUTLINE --- WORKING DRAFT\par}
+ \end{center}
+ 
+ % ---------- STUDENT DETAILS ----------
+@@ -51,6 +52,7 @@
+ \begin{center}
+ 
+ \begin{tabular}{@{}c@{}}
++    \textbf{STUDENT'S NAME -- ID}\\[4pt]
+     \textbf{STUDENT'S NAME -- ID}\\[4pt]
+     \textbf{STUDENT'S NAME -- ID}\\[4pt]
+     \textbf{STUDENT'S NAME -- ID}
+@@ -64,12 +66,10 @@
+ 
+ %\textbf{BSc in Computer Science}
+ 
+-\vspace{1cm}
+-
+ \textbf{Supervisor:} Supervisor name
+ 
+ \vspace{1cm}
+-Department of Computer Engineering\\
++Department of Computer Science\\
+ College of Computer Engineering and Sciences
+ 
+ 
+diff --git a/Chap1_Introduction.tex b/Chap1_Introduction.tex
+--- a/Chap1_Introduction.tex
++++ b/Chap1_Introduction.tex
+@@ -1,38 +1,22 @@
++% Fill the sections below with reviewed text and citations before submission.
+ 
+-Write text here. References are important, they can be used via the command cite and the appropriate label \cite{UML1}.
++\section{Research Context}
++Explain the clinical context and the intended reader.
+ 
+-Second paragraph here...
++\section{Problem Statement}
++State the decision support problem and the research gap.
+ 
+-Third paragraph here...
++\section{Motivation and Significance}
++Explain why the problem deserves a controlled study.
+ 
+-Mathematical equations may be added via the symbols \verb|$$| like $m_d^*$ 
++\section{Research Aim, Questions and Objectives}
++Connect the aim, questions and objectives to measurable outcomes.
+ 
+-or
++\section{Scope, Assumptions and Boundaries}
++Define the supported task, the assumptions and the boundaries.
+ 
+-\verb|\begin{equation} \end{equation}| like the following:
++\section{Proposed Approach and Contributions}
++Summarize the proposed approach and distinguish planned contributions.
+ 
+-\begin{center}
+-
+-\begin{equation}
+-var = \frac{\pi^2}{3}(\frac{{A_B}^2\times C}{5})
+- \label{eq1}
+-\end{equation}
+-
+-\end{center}
+-
+-All figure should be added as in the following and referenced in the text with the command ref: figure \ref{logo}.
+-
+-
+-
+-
+-
+-Sections, subsections, and subsubsections can be added as the following...
+-
+-\section{First Section}
+-
+-Content....
+-
+-
+-
+-
+-
++\section{Report Organization}
++Describe the purpose of each of the five chapters.
+diff --git a/Chap2.tex b/Chap2.tex
+--- a/Chap2.tex
++++ b/Chap2.tex
+@@ -1,22 +1,22 @@
++% Fill the sections below with reviewed text and citations before submission.
+ 
+-\section{Adding tables}
++\section{Clinical Decision Support and Differential Diagnosis}
++Define clinical decision support and differential diagnosis.
+ 
+-Table \ref{firsttable} is an example of comparison of existing systems according to well defined criteria.
++\section{Large Language Models and Structured Outputs}
++Introduce language models and structured outputs.
+ 
++\section{Prompting, Case Context and Memory}
++Explain prompting, clinical context and persistent case information.
+ 
+-\begin{table} [!ht]
+-    \centering
+-       \caption{Table Title here}
+-        \begin{tabular}[h]{p{4cm}p{2cm}p{2cm}p{3cm}p{2cm}}
+-        \hline
+-       System & Criterion 1 & Criterion 2 & Criterion 3 & Criterion 4\\
+-        \hline \hline
+-        \\
+-       .. & .. & .. & .. & ..  \\
+-       .. & .. & .. & .. & ..  \\
+-       .. & .. & .. & .. & ..  \\
+-        \end{tabular}
+-       \label{firsttable}
+-\end{table}
++\section{Agents, Tools and Orchestration}
++Introduce agents, tools and orchestration.
+ 
++\section{Single-Agent and Multi-Agent Workflows}
++Explain single-agent and multi-agent workflows and their dependencies.
+ 
++\section{Retrieval-Augmented Generation}
++Distinguish preparing the evidence index from retrieving during a case.
++
++\section{Evidence, Uncertainty and Human Oversight}
++Explain evidence, uncertainty and physician oversight.
+diff --git a/Chap3.tex b/Chap3.tex
+--- a/Chap3.tex
++++ b/Chap3.tex
+@@ -1,21 +1,22 @@
++% Fill the sections below with reviewed text and citations before submission.
+ 
++\section{Review Scope and Search Method}
++Record actual databases, searches and study selection.
+ 
+-Example of Point List:
++\section{LLMs for Clinical Decision Support and Differential Diagnosis}
++Review published evaluations of clinical language models.
+ 
+-\begin{itemize}
+-\item Item1
+-\item Item2
+-\item Item3
+-\item ...
+-\end{itemize}
++\section{Evidence Retrieval and Citation Support}
++Review retrieval and claim support in published studies.
+ 
++\section{Multi-Agent Clinical Systems}
++Compare the roles, resources and baselines of multi-agent systems.
+ 
+-Example of Numbered List:
++\section{Uncertainty, Safety and Physician Review}
++Review evidence on uncertainty, safety checks and clinician review.
+ 
+-\begin{enumerate}
+-\item item 1
+-\item item2 
+-\item item3
+-\item ...
+-\end{enumerate}
++\section{Comparative Analysis of Published Work}
++Compare methods, data, measures, results and limitations.
+ 
++\section{Research Gaps and Justification}
++Explain the specific question the proposed study can address.
+diff --git a/Chap4.tex b/Chap4.tex
+--- a/Chap4.tex
++++ b/Chap4.tex
+@@ -1,5 +1,57 @@
+-An example of multi frames figure is given in figure 
++% Fill the sections below with reviewed text and citations before submission.
+ 
++\section{Proposed Framework and Architecture}
++Introduce the shared case record, orchestrator, five roles and physician.
+ 
++\section{Design Considerations and Technology Selection}
++Explain tool and framework choices, resources and reproducibility.
+ 
+-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\ No newline at end of file
++\section{Agent Roles and Input/Output Contracts}
++Specify the input, output, tools and completion condition for each agent.
++
++\section{Case State, Scheduling and Early Exits}
++Document dependencies, early exits, notifications and resumption.
++
++\subsection{Case State}
++% Add reviewed content here.
++
++\subsection{Dependencies and Parallel Execution}
++% Add reviewed content here.
++
++\subsection{Alerts and Resumption}
++% Add reviewed content here.
++
++\section{Case Data and Evidence Collections}
++Describe case data, the reference labels and the evidence collection.
++
++\subsection{Case Data}
++% Add reviewed content here.
++
++\subsection{Evidence Collection}
++% Add reviewed content here.
++
++\section{AI Design and Key Methods}
++Explain the methods that implement each role and support the study.
++
++\section{Safety Checks and Clinician-Facing Output}
++Show how the physician receives proposed options, evidence and warnings.
++
++\section{Prototype Implementation and Deployment}
++Document the prototype and its deployment when available.
++
++\section{Experimental Design and Testbed}
++Define the testbed, the comparison conditions and the case data.
++
++\section{Evaluation, Metrics and Reproducibility}
++Define the measures, budget controls, error analysis and reporting.
++
++\subsection{Comparison Conditions}
++% Add reviewed content here.
++
++\subsection{Outcome Measures}
++% Add reviewed content here.
++
++\subsection{Reproducibility and Error Analysis}
++% Add reviewed content here.
++
++% Add a results section after the experiment if it is in scope.
+diff --git a/Conclusion.tex b/Conclusion.tex
+--- a/Conclusion.tex
++++ b/Conclusion.tex
+@@ -0,0 +1,13 @@
++% Fill the sections below with reviewed text and citations before submission.
++
++\section{Project Summary}
++Summarize the research question and the work completed.
++
++\section{Contributions and Findings}
++Report contributions and findings with supporting evidence.
++
++\section{Limitations and Threats to Validity}
++Explain study limitations and threats to validity.
++
++\section{Future Work}
++Identify future work tied to open questions.
+diff --git a/declaration.tex b/declaration.tex
+--- a/declaration.tex
++++ b/declaration.tex
+@@ -1,29 +1 @@
+-
+-
+-I/we hereby declare that this project progress report entitled \textbf{\Title} is based on my/our original work except for citations and quotations which have been duly acknowledged.  I/We also declare that it has not been previously or concurrently submitted for any other degree at PSAU or any other institution.
+-
+-\vspace{2\baselineskip}
+-
+-\begin{table} [!ht]
+-        \centering
+-        \begin{tabular}[h]{p{3cm}p{3cm}p{3cm}p{3cm}}
+-       Student Name & Student ID & Signature & Date\\
+-       .......................  & 
+-       .................. & 
+-       .................. & 
+-       ..................  \\
+-        .......................  & 
+-       .................. & 
+-       .................. & 
+-       ..................  \\
+-       .......................  & 
+-       .................. & 
+-       .................. & 
+-       ..................  \\
+-       .......................  & 
+-       .................. & 
+-       .................. & 
+-       ..................  \\
+-
+-       \end{tabular}
+-\end{table}
++This page is reserved for the signed declaration based on the official template.
+diff --git a/submission_approval.tex b/submission_approval.tex
+--- a/submission_approval.tex
++++ b/submission_approval.tex
+@@ -1,15 +1 @@
+-
+-
+-
+-I certify that this project report entitled {\bf \Title} was prepared by {STUDENT’S NAME} has met the required standard for submission in partial fulfillment of the requirements for the degree of Bachelor of Science in Computer Science at PSAU.\\
+-
+-\begin{flushleft}
+-\textbf{Approved by}\\[1cm]
+-\end{flushleft}
+-
+-\begin{flushleft} \large
+-\emph{Supervisor: …………………………………}\\
+-Signature: ……………………………………\\
+-Date: ………………………………………\\
+-\end{flushleft}
+-
++This page is reserved for the signed submission approval based on the official template.
+diff --git a/Acknowledgement.tex b/Acknowledgement.tex
+--- a/Acknowledgement.tex
++++ b/Acknowledgement.tex
+@@ -1,2 +1 @@
+-
+-We would like to thank everyone who had contributed to successful completion of this project ....................
++Add acknowledgements before submission if appropriate.
+diff --git a/abstract.tex b/abstract.tex
+--- a/abstract.tex
++++ b/abstract.tex
+@@ -1,9 +1,3 @@
++This working outline establishes the structure of the research report. The project studies an agentic framework for physician-facing clinical decision support. The abstract will be completed with the methods and evidence covered in the submitted report.
+ 
+-Write abstract here ...
+-
+-
+-
+-\vspace{\baselineskip}
+-
+-\textbf{Keywords}: keyword1, keyword2, ...
+-
++\textbf{Keywords:} clinical decision support, differential diagnosis, AI agents, retrieval-augmented generation.
+diff --git a/arabic_abstract.tex b/arabic_abstract.tex
+--- a/arabic_abstract.tex
++++ b/arabic_abstract.tex
+@@ -1,4 +1,4 @@
+-
+ \begin{arabtext}
+-يهدف المشروع الى تطوير 
+-\end{arabtext}
+\ No newline at end of file
++هذه مسودة لهيكل تقرير مشروع التخرج. يدرس المشروع إطارا توكيليا لدعم القرار السريري للطبيب.
++تضاف منهجية الدراسة والنتائج الموثقة عند إعداد النسخة النهائية.
++\end{arabtext}
+diff --git a/abbreviations.tex b/abbreviations.tex
+--- a/abbreviations.tex
++++ b/abbreviations.tex
+@@ -1,12 +1,6 @@
+-
+-
+-\begin{table} [!ht]
+-        \centering
+-        \begin{tabular}[h]{p{3cm}p{9cm}}
+-         FTP & File Transfer Protocol \\
+-         WWW &   World Wide Web\\
+-         .... & ............  \\
+-       \end{tabular}
+-\end{table}
+-
+-
++\begin{tabular}{@{}ll@{}}
++AI & Artificial intelligence \\
++CDSS & Clinical decision support system \\
++LLM & Large language model \\
++RAG & Retrieval-augmented generation
++\end{tabular}
+diff --git a/references.tex b/references.tex
+--- a/references.tex
++++ b/references.tex
+@@ -1,18 +1,2 @@
+-\begin{thebibliography}{99}
+-
+-\bibitem{UML1}
+-Patrick Grässle, Henriette Baumann, and Philippe Baumann.
+-UML 2.0 in Action A Project-Based Tutorial. 
+-Packt Publishing.
+-2005.
+-
+-\bibitem{label2}
+-Patrick Grässle, Henriette Baumann, and Philippe Baumann.
+-UML 2.0 in Action A Project-Based Tutorial. 
+-Packt Publishing.
+-2005.
+-
+-                   
+-
+-\end{thebibliography}
+-\newpage
+\ No newline at end of file
++\chapter*{References}
++Add the sources cited in the drafted chapters here.
