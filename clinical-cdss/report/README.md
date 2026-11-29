@@ -1,9 +1,15 @@
-# PSAU Graduation Project I — Section 6165
+# تقرير مشروع التخرج الأول · الشعبة 6165
 
-Project No. 4 · Research Track · 11/2026.
+**رقم المشروع** 4 · **التاريخ** `2026/11`
 
-- [Editable Word report](6165Fyp1.docx)
-- [Editable LaTeX source and build instructions](6165Fyp1_LaTeX.zip)
-- [Compiled report in the department's submission naming format](6165Fyp1.pdf)
-- [Guide for the opening and the five chapters](PSAU_FYP1_Report_Guide.md)
-- [Revision and source review](PSAU_FYP1_Source_Review.md)
+هذه النسخة تضم الغلافين والصفحات التمهيدية والملخصين والفهرس وعناوين الفصول الخمسة. تعرض في 20 صفحة مقاس Letter، ويضم الفهرس صفحتين و55 رابطًا.
+
+| الملف | الاستعمال |
+| --- | --- |
+| [6165Fyp1.docx](6165Fyp1.docx) | نسخة Word قابلة للتحرير بهوية الغلاف من قالب القسم وحقول الفهرس وترقيم الصفحات. |
+| [6165Fyp1_LaTeX.zip](6165Fyp1_LaTeX.zip) | مصدر LaTeX وملف المحتوى المشترك وتعليمات التوليد والتجميع. |
+| [6165Fyp1.pdf](6165Fyp1.pdf) | الوثيقة الناتجة من تجميع `mainpage.tex` من حزمة المصدر. |
+| [PSAU_FYP1_Report_Guide.md](PSAU_FYP1_Report_Guide.md) | شرح تعبئة كل صفحة وبدء الكتابة تحت كل عنوان في الفهرس. |
+| [PSAU_FYP1_Source_Review.md](PSAU_FYP1_Source_Review.md) | أصل البيانات والعبارات، وأسباب التعديلات، والتحقق من الملفات. |
+
+عند تحديث التقرير احفظ تعديلات التمهيد والعناوين في `report_content.json`، ثم أعد توليد Word وLaTeX وراجع ترقيم الصفحات والروابط. ترد خطوات البناء داخل حزمة المصدر. يبقى حقل التوقيع متاحًا لصاحبه في الإقرار والموافقة. تسجل مواد هذا المجلد عمل الفريق ومصادره المباشرة وفق سياسة المراجعة في الجذر.
