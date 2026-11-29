@@ -4,14 +4,14 @@ Research Closure Protocol for the GP1 Chapter 2 research foundation, *An Agentic
 
 ## Current stage
 
-**Stage 2, Phase 2A (input audit and research plan) — complete; AWAITING USER REVIEW before Phase 2B.**
+**Stage 2 (Phases 2A–2D) — complete; AWAITING USER REVIEW AND APPROVAL. Stage 3 has NOT started.**
 Stage 1 was explicitly approved by the user (29 Nov 2026). Stage 2 runs under the user's Stage 2 Master Prompt (phases 2A–2D).
 
 | Stage | Status | Date |
 |---|---|---|
 | Stage 1: Evidence matrix repair and inventory cleanup | **Approved** | 29 Nov 2026 |
-| Stage 2, Phase 2A: input audit and plan | Complete, awaiting review | 29 Nov 2026 |
-| Stage 2, Phases 2B–2D: searches, verification, deliverables 10–17 | Not started | |
+| Stage 2, Phase 2A: input audit and plan | Approved (user decisions A–E) | 29 Nov 2026 |
+| Stage 2, Phases 2B–2D: searches, verification, deliverables 10–17 | **Complete, awaiting approval** | 29 Nov 2026 |
 | Stage 3: Core source verification, decision register and closure | Not started | |
 
 ## Completed tasks (Stage 1)
@@ -72,7 +72,7 @@ Stage 1 was explicitly approved by the user (29 Nov 2026). Stage 2 runs under th
 - Retraction checks.
 - Saudi/GCC institutional texts.
 - Decision register D1–D9.
-- Outputs 11, 12 and 13.
+- Outputs 18, 19 and 20 (renumbered from 11–13 by decision B).
 
 ## Files created or modified
 
@@ -145,7 +145,71 @@ All Stage 1 files are in `06_Research_Outputs/Chapter2_Research_Foundation_v2/St
   - This log has moved to `Chapter2_Research_Foundation_v2/00_Research_Closure_Progress_Log.md`.
   - The Stage 1 copy is kept for history.
 
+## Stage 2, Phases 2B–2D (29 Nov 2026)
+
+- **User decisions applied.**
+  - A: SDL login by the user. PSAU access goes through Blackboard → SDL → OCLC EZproxy.
+  - B: Stage 3 files renumbered 18–20.
+  - C: screening depth 50 (Scholar) / 100 (others), with documented shortfalls.
+  - D: site approvals limited to academic and publisher sites.
+  - E: Crossref deferred.
+- **Searches (23 log entries).**
+  - PubMed: PM1–PM7.
+  - IEEE Xplore: IE1–IE2.
+  - arXiv: AX1–AX2.
+  - Google Scholar: GS1–GS4 (plus GS0, the access test).
+  - Web of Science via SDL: WS1–WS3.
+  - ACM via SDL: AC2.
+  - Failed attempts, logged: GS1-FAIL (CAPTCHA) and AC1-FAIL (Cloudflare).
+  - Public web search for Saudi sources: WG1-3.
+  - Scopus: not searched (not in the SDL A–Z list).
+- **Counts.**
+  - 1,420 records screened (title level).
+  - 46 hits on existing IDs.
+  - 128 duplicates within Stage 2.
+  - 1,079 excluded.
+  - 167 shortlisted.
+  - **26 new IDs, [181]–[206]**, verified at abstract level (all PARTIALLY VERIFIED).
+  - 17 updates to existing IDs.
+  - 143 candidates held in a pool (no ID).
+- **Key findings.**
+  - The external register overstated novelty: 8 of its 11 works already exist in the matrix.
+  - [17] journal figures are verified at section level.
+  - [156] and [182] are related but distinct studies.
+  - G7 evidence runs in both directions ([187], [188], [200] vs [181], [198], [199]); no medical study matched on tokens, tools and retrieval was found.
+  - G10′ prior art is now peer-reviewed ([184]–[187]).
+  - Bidirectional escalation errors are documented ([190], [191], [193]).
+- **Change proposals (not applied).**
+  - CP1–CP5 (15 §8), including a rules-only baseline (P-B1) and a self-consistency baseline at equal tokens (P-B2).
+- **Deliverables** (`Stage2/`):
+  - 10 – Expanded Search Log
+  - 11 – New Source Inventory
+  - 12 – Evidence Matrix Additions (xlsx)
+  - 13 – Comparative Analysis
+  - 14 – Research Gaps Update
+  - 15 – Project Implications
+  - 16 – Unresolved Issues
+  - 17 – Quality Control Report
+  - Scripts: `data_stage2.py`, `build_stage2.py`, `make_md.py`, `qc_stage2.py`, `log/searches.jsonl`, `log/chk.py`
+- **QC:** 21/21 automated checks pass. 7 concrete errors were found and corrected (17 §2).
+- **Open items (16).**
+  - Not yet screened to depth: WoS WS2/WS3 and ACM.
+  - Pool of 143 candidates not verified.
+  - Crossref needed for retraction checks in Stage 3.
+  - Official SDAIA texts still missing.
+
 ## Exact next action
+
+**Current:** wait for the user's approval of Stage 2, or change requests.
+- **If changes are requested:** edit `data_stage2.py` or the search log, re-run `build_stage2.py`, then `make_md.py`, then `qc_stage2.py`, and ask for approval again.
+- **If approved:** start Stage 3 and produce:
+  - 18_Core_Source_Verification_Report.md
+  - 19_Team_Decision_Register.md
+  - 20_Final_Research_Closure_Report.md
+
+  Begin by enabling Crossref (D-S2-4) and verifying the top candidates in the pool. Do not draft Chapter 2.
+
+**Previous Phase 2A instruction (completed):**
 
 **Current (Stage 2):** wait for the user's review of the Phase 2A plan and the decisions A–E. Then run Phases 2B → 2C → 2D and stop at the end of Stage 2. Do not start Stage 3.
 
