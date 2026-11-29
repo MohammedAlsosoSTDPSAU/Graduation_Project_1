@@ -1,11 +1,9 @@
-# PSAU FYP1 report opening
+# PSAU Graduation Project I — Section 6165
 
-November 2026 · Research Track
+Project No. 4 · Research Track · 11/2026.
 
-The opening contains the complete front matter and the five-chapter outline. The writing guide and source review support the next drafting stage.
-
-- [Editable Word report](PSAU_FYP1_Report_Opening.docx)
-- [Editable LaTeX source](PSAU_FYP1_Report_LaTeX.zip)
-- [Compiled PDF](PSAU_FYP1_Report_Opening.pdf)
-- [Guide for each heading](PSAU_FYP1_Report_Guide.md)
-- [Source review and validation](PSAU_FYP1_Source_Review.md)
+- [Editable Word report](6165Fyp1.docx)
+- [Editable LaTeX source and build instructions](6165Fyp1_LaTeX.zip)
+- [Compiled report in the department's submission naming format](6165Fyp1.pdf)
+- [Guide for the opening and the five chapters](PSAU_FYP1_Report_Guide.md)
+- [Revision and source review](PSAU_FYP1_Source_Review.md)
