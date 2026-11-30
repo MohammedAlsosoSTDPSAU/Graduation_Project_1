@@ -198,9 +198,30 @@ All Stage 1 files are in `06_Research_Outputs/Chapter2_Research_Foundation_v2/St
   - Crossref needed for retraction checks in Stage 3.
   - Official SDAIA texts still missing.
 
+## Stage 2 addendum: eight uploaded papers (30 Nov 2026)
+
+- **Trigger:** the user's "MASTER PROMPT: Stage 2 Research Expansion, Source Verification & Evidence Integration", with 8 PDFs (N1–N8). Instruction: "Start with Phase 2A-1 only."
+- **Phase 2A-1 done:** `Stage2_Addendum/Stage2_Phase2A1_Eight_Papers_Preliminary_Audit.md`.
+- **Decisions:**
+
+  | Paper | Decision |
+  |---|---|
+  | N1 | NEW_SOURCE_CANDIDATE |
+  | N2 | VERSION_RELATIONSHIP_UNRESOLVED (excluded at title level in AX1 #60 / IE1 #21; to be re-opened) |
+  | N3 | NEW_SOURCE_CANDIDATE, high priority (Hawashin et al., Clinical eHealth 2026) |
+  | N4–N8 | REJECTED_FROM_CORE_EVIDENCE |
+
+- **No ID assigned. Files 10–17 unchanged.** Any new IDs will start at [207].
+- **Open:**
+  - Q1: file-number 18 conflict with Stage 3.
+  - Q2: the Stage 2 approval route.
+  - Q3–Q6: listed in the audit, §8.
+
 ## Exact next action
 
-**Current:** wait for the user's approval of Stage 2, or change requests.
+**Current (addendum):** wait for the user's approval of Phase 2A-1 and the answers to Q1–Q6. Then run addendum 2B (searches S1–S5 as approved), 2C (full-text checks, the Hawashin-vs-project comparison, the G10′ reassessment), and 2D (change-logged updates to 10–17, the audit report file, QC). Stop after each phase if the user asks. Do not start Stage 3. Do not draft Chapter 2.
+
+**Previous instruction (still pending):** wait for the user's approval of Stage 2, or change requests.
 - **If changes are requested:** edit `data_stage2.py` or the search log, re-run `build_stage2.py`, then `make_md.py`, then `qc_stage2.py`, and ask for approval again.
 - **If approved:** start Stage 3 and produce:
   - 18_Core_Source_Verification_Report.md
