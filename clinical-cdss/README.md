@@ -2,13 +2,14 @@
 
 **Agentic Framework for Healthcare Care Decision Support System**
 
-قسم علوم الحاسب · مسار البحث · PSAU · الشعبة 6165 · المشروع 4 · المشرف Prof. Ammar Mohammed · إصدار 2026/11/30
+قسم علوم الحاسب · مسار البحث · PSAU · الشعبة 6165 · المشروع 4 · المشرف Prof. Ammar Mohammed · الإصدار R2 · 2026/11/30
 
 يعد الإطار مراجعة للحالة السريرية والأدلة والاحتمالات والمؤشرات المهمة للطبيب عبر خمسة أدوار منسقة. تصف هذه النسخة تصميم مشروع جامعي وخطة تقويمه.
 
 | ما تحتاج إليه | الملف |
 | --- | --- |
 | قراءة آخر نطاق وموضع استئناف العمل | [PROJECT_STATUS.md](PROJECT_STATUS.md) |
+| مقارنة التعديلات بالإصدار السابق | [سجل التعديلات R2](report/6165Fyp1_R2_Changes_AR.md) |
 | معاينة التقرير المجمّع | [6165Fyp1.pdf](report/6165Fyp1.pdf) |
 | تحرير Word | [6165Fyp1.docx](report/6165Fyp1.docx) |
 | تحرير وبناء XeLaTeX | [6165Fyp1_LaTeX.zip](report/6165Fyp1_LaTeX.zip) |
