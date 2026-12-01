@@ -1,20 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="46.28571mm" viewBox="0 0 1400 360" role="img" aria-labelledby="title description">
-<title id="title">Updating a case during physician review</title>
-<desc id="description">An incomplete case at version one receives a physician update. The revised case is version two. The affected outputs are checked against the new information.</desc>
-<defs><marker id="end" viewBox="0 0 16 14" markerWidth="16" markerHeight="14" refX="15" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 16 7 L 0 14 Z" fill="#4E6590"/></marker></defs>
-<rect width="1400" height="360" fill="white"/>
-<path d="M 407 142 L 515 142" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" />
-<path d="M 884 142 L 990 142" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" />
-<path d="M 1175 207 L 1175 272 L 1000 272" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="9 9"/>
-<rect x="34" y="74" width="373" height="133" rx="17" fill="#ECF3FC" stroke="#839AB1" stroke-width="2.7"/>
-<text x="220.5" y="116" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Case version 1</text>
-<text x="220.5" y="155" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Onset is unknown</text>
-<rect x="515" y="74" width="369" height="133" rx="17" fill="#FFF3DD" stroke="#839AB1" stroke-width="2.7"/>
-<text x="699.5" y="116" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Physician adds onset</text>
-<text x="699.5" y="155" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">New dated case fact</text>
-<rect x="990" y="74" width="375" height="133" rx="17" fill="#E7F4F4" stroke="#839AB1" stroke-width="2.7"/>
-<text x="1177.5" y="116" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Case version 2</text>
-<text x="1177.5" y="155" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Onset is now recorded</text>
-<rect x="460" y="232" width="540" height="81" rx="17" fill="#E8F5EF" stroke="#839AB1" stroke-width="2.7"/>
-<text x="730" y="283" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Recheck affected outputs</text>
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="408pt" height="104pt" viewBox="0 0 408 104" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:13:31.492063</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 104 
+L 408 104 
+L 408 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 117.800659 47 
+Q 132.499616 47 145.991097 47 
+" clip-path="url(#p13d2f88c81)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 141.991097 45 
+L 145.991097 47 
+L 141.991097 49 
+z
+" clip-path="url(#p13d2f88c81)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 258.800659 47 
+Q 273.499616 47 286.991097 47 
+" clip-path="url(#p13d2f88c81)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 282.991097 45 
+L 286.991097 47 
+L 282.991097 49 
+z
+" clip-path="url(#p13d2f88c81)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 13.92 70.08 
+L 112.08 70.08 
+Q 116.08 70.08 116.08 66.08 
+L 116.08 27.92 
+Q 116.08 23.92 112.08 23.92 
+L 13.92 23.92 
+Q 9.92 23.92 9.92 27.92 
+L 9.92 66.08 
+Q 9.92 70.08 13.92 70.08 
+z
+" clip-path="url(#p13d2f88c81)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 152.92 70.08 
+L 253.08 70.08 
+Q 257.08 70.08 257.08 66.08 
+L 257.08 27.92 
+Q 257.08 23.92 253.08 23.92 
+L 152.92 23.92 
+Q 148.92 23.92 148.92 27.92 
+L 148.92 66.08 
+Q 148.92 70.08 152.92 70.08 
+z
+" clip-path="url(#p13d2f88c81)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 293.92 70.08 
+L 394.08 70.08 
+Q 398.08 70.08 398.08 66.08 
+L 398.08 27.92 
+Q 398.08 23.92 394.08 23.92 
+L 293.92 23.92 
+Q 289.92 23.92 289.92 27.92 
+L 289.92 66.08 
+Q 289.92 70.08 293.92 70.08 
+z
+" clip-path="url(#p13d2f88c81)" style="fill: #e8f5ef; stroke: #327969; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(37.035938 44.236453)">Case facts</text>
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(5.707812 55.282297)">Recorded observations</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(160.927344 44.236453)">Decision support</text>
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(150.002344 55.282297)">Suggestions or alerts</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(302.369531 44.236453)">Physician review</text>
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(292.792969 55.282297)">Sources and context</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="204" y="90.483438" transform="rotate(-0 204 90.483438)">The physician decides how to act on the information</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p13d2f88c81">
+   <rect x="0" y="0" width="408" height="104"/>
+  </clipPath>
+ </defs>
 </svg>

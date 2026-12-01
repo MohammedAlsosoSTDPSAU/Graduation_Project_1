@@ -1,33 +1,188 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="55.54286mm" viewBox="0 0 1400 432" role="img" aria-labelledby="title description">
-<title id="title">Preparing an evidence index and using it in a case review</title>
-<desc id="description">During index preparation, references become chunks and source metadata. At review time, the query uses the search index to retrieve passages, which accompany the draft.</desc>
-<defs><marker id="end" viewBox="0 0 16 14" markerWidth="16" markerHeight="14" refX="15" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 16 7 L 0 14 Z" fill="#4E6590"/></marker></defs>
-<rect width="1400" height="432" fill="white"/>
-<rect x="16" y="15" width="1368" height="183" rx="17" fill="#F5F8FC" stroke="#CFDBE7" stroke-width="2.7"/>
-<rect x="16" y="231" width="1368" height="185" rx="17" fill="#F4F9F7" stroke="#CBDED6" stroke-width="2.7"/>
-<text x="39" y="54" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="700" fill="#192D42">Prepare the reference index</text>
-<text x="39" y="270" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="700" fill="#192D42">Review a case</text>
-<path d="M 405 130 L 495 130" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" />
-<path d="M 905 130 L 995 130" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" />
-<path d="M 405 352 L 495 352" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" />
-<path d="M 905 352 L 995 352" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" />
-<path d="M 1172 185 L 1172 214 L 700 214 L 700 284" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="9 9"/>
-<rect x="38" y="77" width="367" height="108" rx="17" fill="#ECF3FC" stroke="#839AB1" stroke-width="2.7"/>
-<text x="221.5" y="119" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Selected references</text>
-<text x="221.5" y="158" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Title, date, and version</text>
-<rect x="495" y="77" width="410" height="108" rx="17" fill="#ECF3FC" stroke="#839AB1" stroke-width="2.7"/>
-<text x="700.0" y="119" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Chunks and metadata</text>
-<text x="700.0" y="158" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Passages with locations</text>
-<rect x="995" y="77" width="367" height="108" rx="17" fill="#ECF3FC" stroke="#839AB1" stroke-width="2.7"/>
-<text x="1178.5" y="119" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Search index</text>
-<text x="1178.5" y="158" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Lexical or vector access</text>
-<rect x="38" y="290" width="367" height="111" rx="17" fill="#E7F4F4" stroke="#839AB1" stroke-width="2.7"/>
-<text x="221.5" y="332" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Case query</text>
-<text x="221.5" y="371" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Focused question</text>
-<rect x="495" y="290" width="410" height="111" rx="17" fill="#E7F4F4" stroke="#839AB1" stroke-width="2.7"/>
-<text x="700.0" y="332" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Retrieved passages</text>
-<text x="700.0" y="371" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Candidate evidence</text>
-<rect x="995" y="290" width="367" height="111" rx="17" fill="#E8F5EF" stroke="#839AB1" stroke-width="2.7"/>
-<text x="1178.5" y="332" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Draft summary</text>
-<text x="1178.5" y="371" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Claims with source links</text>
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="408pt" height="140pt" viewBox="0 0 408 140" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:13:31.624158</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 140 
+L 408 140 
+L 408 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 118.797119 33 
+Q 134.000322 33 147.996049 33 
+" clip-path="url(#pc7187caf56)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 143.996049 31 
+L 147.996049 33 
+L 143.996049 35 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 258.797119 33 
+Q 274.000322 33 287.996049 33 
+" clip-path="url(#pc7187caf56)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 283.996049 31 
+L 287.996049 33 
+L 283.996049 35 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 289.202881 104 
+Q 273.999678 104 260.003951 104 
+" clip-path="url(#pc7187caf56)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 264.003951 106 
+L 260.003951 104 
+L 264.003951 102 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 149.202881 104 
+Q 133.999678 104 120.003951 104 
+" clip-path="url(#pc7187caf56)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 124.003951 106 
+L 120.003951 104 
+L 124.003951 102 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 327.310852 52.619354 
+Q 284.000319 68.499883 241.823457 83.964732 
+" clip-path="url(#pc7187caf56)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 246.267472 84.465466 
+L 241.823457 83.964732 
+L 244.890453 80.709961 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 13.92 52.08 
+L 113.08 52.08 
+Q 117.08 52.08 117.08 48.08 
+L 117.08 17.92 
+Q 117.08 13.92 113.08 13.92 
+L 13.92 13.92 
+Q 9.92 13.92 9.92 17.92 
+L 9.92 48.08 
+Q 9.92 52.08 13.92 52.08 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 154.92 52.08 
+L 253.08 52.08 
+Q 257.08 52.08 257.08 48.08 
+L 257.08 17.92 
+Q 257.08 13.92 253.08 13.92 
+L 154.92 13.92 
+Q 150.92 13.92 150.92 17.92 
+L 150.92 48.08 
+Q 150.92 52.08 154.92 52.08 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 294.92 52.08 
+L 394.08 52.08 
+Q 398.08 52.08 398.08 48.08 
+L 398.08 17.92 
+Q 398.08 13.92 394.08 13.92 
+L 294.92 13.92 
+Q 290.92 13.92 290.92 17.92 
+L 290.92 48.08 
+Q 290.92 52.08 294.92 52.08 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 13.92 123.08 
+L 113.08 123.08 
+Q 117.08 123.08 117.08 119.08 
+L 117.08 88.92 
+Q 117.08 84.92 113.08 84.92 
+L 13.92 84.92 
+Q 9.92 84.92 9.92 88.92 
+L 9.92 119.08 
+Q 9.92 123.08 13.92 123.08 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 154.92 123.08 
+L 253.08 123.08 
+Q 257.08 123.08 257.08 119.08 
+L 257.08 88.92 
+Q 257.08 84.92 253.08 84.92 
+L 154.92 84.92 
+Q 150.92 84.92 150.92 88.92 
+L 150.92 119.08 
+Q 150.92 123.08 154.92 123.08 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 294.92 123.08 
+L 394.08 123.08 
+Q 398.08 123.08 398.08 119.08 
+L 398.08 88.92 
+Q 398.08 84.92 394.08 84.92 
+L 294.92 84.92 
+Q 290.92 84.92 290.92 88.92 
+L 290.92 119.08 
+Q 290.92 123.08 294.92 123.08 
+z
+" clip-path="url(#pc7187caf56)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="63.5" y="35.759375" transform="rotate(-0 63.5 35.759375)">Source documents</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="204" y="35.759375" transform="rotate(-0 204 35.759375)">Text chunks</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="344.5" y="35.759375" transform="rotate(-0 344.5 35.759375)">Search index</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="63.5" y="106.759375" transform="rotate(-0 63.5 106.759375)">Draft answer</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="204" y="106.759375" transform="rotate(-0 204 106.759375)">Candidate passages</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="344.5" y="106.759375" transform="rotate(-0 344.5 106.759375)">Question</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="88" y="71.483437" transform="rotate(-0 88 71.483437)">Index before retrieval</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc7187caf56">
+   <rect x="0" y="0" width="408" height="140"/>
+  </clipPath>
+ </defs>
 </svg>

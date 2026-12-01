@@ -1,122 +1,303 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="149.311475mm"
-     viewBox="0 0 1220 1012" role="img" aria-labelledby="figure-title figure-description">
-  <title id="figure-title">Multi-Agent Clinical Decision Support Workflow</title>
-  <desc id="figure-description">
-    Case Preparation sends context to Evidence Retrieval, case facts to Differential Diagnosis,
-    and measurements to Risk Review. Evidence Retrieval uses clinical references and sends
-    evidence passages to Differential Diagnosis. An optional focused query goes back to
-    Evidence Retrieval. Diagnostic suggestions and risk findings go to Evidence Verification,
-    which sends a summary to the physician. Risk Review can also send an early alert.
-    The physician can supply new or corrected case data.
-  </desc>
-
-  <defs>
-    <marker id="arrow-main" markerWidth="12" markerHeight="12" refX="11" refY="6"
-            orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M 0 0.5 L 11 6 L 0 11.5 Z" fill="#42566B"/>
-    </marker>
-    <marker id="arrow-feedback" markerWidth="12" markerHeight="12" refX="11" refY="6"
-            orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M 0 0.5 L 11 6 L 0 11.5 Z" fill="#4E6B8B"/>
-    </marker>
-    <marker id="arrow-alert" markerWidth="12" markerHeight="12" refX="11" refY="6"
-            orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M 0 0.5 L 11 6 L 0 11.5 Z" fill="#916020"/>
-    </marker>
-  </defs>
-
-  <rect width="1220" height="1012" fill="#FFFFFF"/>
-  <text x="610" y="54" text-anchor="middle" fill="#152841" font-size="37" font-weight="700"
-        font-family="Liberation Sans, Arial, sans-serif">Multi-Agent Clinical Decision Support Workflow</text>
-
-  <g id="cdss-boundary">
-    <rect x="242" y="180" width="801" height="664" rx="20"
-          fill="#FAFCFE" stroke="#C5D2DD" stroke-width="1.8"/>
-    <text x="266" y="213" fill="#4D6175" font-size="20" font-weight="700"
-          font-family="Liberation Sans, Arial, sans-serif">CDSS agents</text>
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="408pt" height="256pt" viewBox="0 0 408 256" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:13:32.073339</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 256 
+L 408 256 
+L 408 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
   </g>
-
-  <g id="main-data-flow" fill="none" stroke="#42566B" stroke-width="2.65"
-     stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)">
-    <path id="case-to-preparation" d="M 610 146 V 212"/>
-    <path id="preparation-to-retrieval" d="M 519 290 V 322 Q 519 330 511 330 H 435 Q 427 330 427 338 V 380"/>
-    <path id="preparation-to-diagnosis" d="M 611 290 V 610 Q 611 618 603 618 H 588"/>
-    <path id="preparation-to-risk" d="M 699 290 V 322 Q 699 330 707 330 H 875 Q 883 330 883 338 V 380"/>
-    <path id="references-to-retrieval" d="M 211 420 H 266"/>
-    <path id="retrieval-to-diagnosis" d="M 370 459 V 578"/>
-    <path id="diagnosis-to-verification" d="M 427 657 V 700 Q 427 708 435 708 H 525 Q 533 708 533 716 V 733"/>
-    <path id="risk-to-verification" d="M 883 459 V 700 Q 883 708 875 708 H 698 Q 690 708 690 716 V 733"/>
-    <path id="verification-to-physician" d="M 610 811 V 925"/>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 204 37.799561 
+Q 204 42.498768 204 45.990499 
+" clip-path="url(#p40fa08bad9)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 206 41.990499 
+L 204 45.990499 
+L 202 41.990499 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 204 77.799561 
+Q 204 82.498768 204 85.990499 
+" clip-path="url(#p40fa08bad9)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 206 81.990499 
+L 204 85.990499 
+L 202 81.990499 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 158.246582 114.389648 
+Q 124.000087 121.999981 90.932315 129.348374 
+" clip-path="url(#p40fa08bad9)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 95.270924 130.433027 
+L 90.932315 129.348374 
+L 94.403203 126.528278 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 249.759949 114.385742 
+Q 284.499474 121.999885 318.059522 129.355512 
+" clip-path="url(#p40fa08bad9)" style="fill: none; stroke: #327969; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 314.580463 126.545503 
+L 318.059522 129.355512 
+L 313.724079 130.452753 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #327969; stroke: #327969; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 71 160.801758 
+Q 71 165.002059 71 167.994884 
+" clip-path="url(#p40fa08bad9)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 73 163.994884 
+L 71 167.994884 
+L 69 163.994884 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 71 200.801758 
+Q 71 205.002059 71 207.994884 
+" clip-path="url(#p40fa08bad9)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 73 203.994884 
+L 71 207.994884 
+L 69 203.994884 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 337 160.801758 
+Q 337 165.002059 337 167.994884 
+" clip-path="url(#p40fa08bad9)" style="fill: none; stroke: #327969; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 339 163.994884 
+L 337 167.994884 
+L 335 163.994884 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #327969; stroke: #327969; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 337 200.801758 
+Q 337 205.002059 337 207.994884 
+" clip-path="url(#p40fa08bad9)" style="fill: none; stroke: #327969; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 339 203.994884 
+L 337 207.994884 
+L 335 203.994884 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #327969; stroke: #327969; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 133.799683 225 
+Q 143.500536 225 151.993912 225 
+" clip-path="url(#p40fa08bad9)" style="fill: none; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 147.993912 223 
+L 151.993912 225 
+L 147.993912 227 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #57778f; stroke: #57778f; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 275.200317 225 
+Q 265.499464 225 257.006088 225 
+" clip-path="url(#p40fa08bad9)" style="fill: none; stroke: #327969; stroke-width: 1.08; stroke-linecap: round"/>
+    <path d="M 261.006088 227 
+L 257.006088 225 
+L 261.006088 223 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #327969; stroke: #327969; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 115.92 36.08 
+L 292.08 36.08 
+Q 296.08 36.08 296.08 32.08 
+L 296.08 11.92 
+Q 296.08 7.92 292.08 7.92 
+L 115.92 7.92 
+Q 111.92 7.92 111.92 11.92 
+L 111.92 32.08 
+Q 111.92 36.08 115.92 36.08 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #e8f5ef; stroke: #327969; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 114.92 76.08 
+L 293.08 76.08 
+Q 297.08 76.08 297.08 72.08 
+L 297.08 52.92 
+Q 297.08 48.92 293.08 48.92 
+L 114.92 48.92 
+Q 110.92 48.92 110.92 52.92 
+L 110.92 72.08 
+Q 110.92 76.08 114.92 76.08 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 135.92 114.08 
+L 272.08 114.08 
+Q 276.08 114.08 276.08 110.08 
+L 276.08 92.92 
+Q 276.08 88.92 272.08 88.92 
+L 135.92 88.92 
+Q 131.92 88.92 131.92 92.92 
+L 131.92 110.08 
+Q 131.92 114.08 135.92 114.08 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 13.92 159.08 
+L 128.08 159.08 
+Q 132.08 159.08 132.08 155.08 
+L 132.08 133.92 
+Q 132.08 129.92 128.08 129.92 
+L 13.92 129.92 
+Q 9.92 129.92 9.92 133.92 
+L 9.92 155.08 
+Q 9.92 159.08 13.92 159.08 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 13.92 199.08 
+L 128.08 199.08 
+Q 132.08 199.08 132.08 195.08 
+L 132.08 174.92 
+Q 132.08 170.92 128.08 170.92 
+L 13.92 170.92 
+Q 9.92 170.92 9.92 174.92 
+L 9.92 195.08 
+Q 9.92 199.08 13.92 199.08 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 13.92 239.08 
+L 128.08 239.08 
+Q 132.08 239.08 132.08 235.08 
+L 132.08 214.92 
+Q 132.08 210.92 128.08 210.92 
+L 13.92 210.92 
+Q 9.92 210.92 9.92 214.92 
+L 9.92 235.08 
+Q 9.92 239.08 13.92 239.08 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #eaf3f8; stroke: #57778f; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 280.92 159.08 
+L 394.08 159.08 
+Q 398.08 159.08 398.08 155.08 
+L 398.08 133.92 
+Q 398.08 129.92 394.08 129.92 
+L 280.92 129.92 
+Q 276.92 129.92 276.92 133.92 
+L 276.92 155.08 
+Q 276.92 159.08 280.92 159.08 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #e8f5ef; stroke: #327969; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 280.92 199.08 
+L 394.08 199.08 
+Q 398.08 199.08 398.08 195.08 
+L 398.08 174.92 
+Q 398.08 170.92 394.08 170.92 
+L 280.92 170.92 
+Q 276.92 170.92 276.92 174.92 
+L 276.92 195.08 
+Q 276.92 199.08 280.92 199.08 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #e8f5ef; stroke: #327969; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 280.92 239.08 
+L 394.08 239.08 
+Q 398.08 239.08 398.08 235.08 
+L 398.08 214.92 
+Q 398.08 210.92 394.08 210.92 
+L 280.92 210.92 
+Q 276.92 210.92 276.92 214.92 
+L 276.92 235.08 
+Q 276.92 239.08 280.92 239.08 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #e8f5ef; stroke: #327969; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 158.92 239.08 
+L 250.08 239.08 
+Q 254.08 239.08 254.08 235.08 
+L 254.08 214.92 
+Q 254.08 210.92 250.08 210.92 
+L 158.92 210.92 
+Q 154.92 210.92 154.92 214.92 
+L 154.92 235.08 
+Q 154.92 239.08 158.92 239.08 
+z
+" clip-path="url(#p40fa08bad9)" style="fill: #e8f5ef; stroke: #327969; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="204" y="24.759375" transform="rotate(-0 204 24.759375)">Physician input and case updates</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="204" y="65.259375" transform="rotate(-0 204 65.259375)">Orchestrator and version checks</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 500; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="204" y="104.259375" transform="rotate(-0 204 104.259375)">1  Case Preparation</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(27.141875 142.012808)">2  Clinical Evidence</text>
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(51.002422 151.954067)">Retrieval</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(40.232656 182.512808)">3  Differential</text>
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(49.126484 192.454067)">Diagnosis</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="71" y="227.483438" transform="rotate(-0 71 227.483438)">5  Evidence Verification</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(287.306719 142.012808)">4  Clinical Risk Review</text>
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(298.229766 151.954067)">Configured check</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(309.334922 182.512808)">Display gate</text>
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(282.235078 192.454067)">Rule and current version</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="337.5" y="227.483438" transform="rotate(-0 337.5 227.483438)">Early alert</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 500; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #16334a" x="204.5" y="227.483438" transform="rotate(-0 204.5 227.483438)">Physician review</text>
+   </g>
   </g>
-
-  <g id="conditional-data-flow" fill="none" stroke-width="2.45" stroke-dasharray="7 7"
-     stroke-linecap="round" stroke-linejoin="round">
-    <g stroke="#4E6B8B" marker-end="url(#arrow-feedback)">
-      <path id="diagnosis-to-retrieval" d="M 490 578 V 459"/>
-      <path id="physician-to-case" d="M 461 955 H 37 Q 27 955 27 945 V 128 Q 27 118 37 118 H 474"/>
-    </g>
-    <path id="risk-to-physician" stroke="#916020" marker-end="url(#arrow-alert)"
-          d="M 1028 420 H 1147 Q 1157 420 1157 430 V 945 Q 1157 955 1147 955 H 759"/>
-  </g>
-
-  <g id="workflow-inputs-and-output" font-family="Liberation Sans, Arial, sans-serif"
-     font-weight="700" fill="#172B43" text-anchor="middle">
-    <g id="case-data">
-      <rect x="474" y="91" width="272" height="55" rx="15"
-            fill="#F2F6FB" stroke="#8499AE" stroke-width="2"/>
-      <text x="610" y="127" font-size="25">Case Data</text>
-    </g>
-    <g id="clinical-references">
-      <rect x="49" y="382" width="162" height="75" rx="13"
-            fill="#FFFFFF" stroke="#94A4B2" stroke-width="2"/>
-      <text x="130" y="415" font-size="23">Clinical<tspan x="130" dy="25">References</tspan></text>
-    </g>
-    <g id="physician-review">
-      <rect x="461" y="925" width="298" height="61" rx="16"
-            fill="#EAF0F7" stroke="#748AA1" stroke-width="2.2"/>
-      <text x="610" y="965" font-size="27">Physician Review</text>
-    </g>
-  </g>
-
-  <g id="agents" font-family="Liberation Sans, Arial, sans-serif" font-size="26"
-     font-weight="700" fill="#172B43" text-anchor="middle" stroke-width="2.2">
-    <g id="case-preparation-agent">
-      <rect x="452" y="212" width="316" height="78" rx="14" fill="#EDF4FF" stroke="#7697C7"/>
-      <text x="610" y="246">Case Preparation<tspan x="610" dy="28">Agent</tspan></text>
-    </g>
-    <g id="clinical-evidence-retrieval-agent">
-      <rect x="266" y="380" width="322" height="79" rx="14" fill="#E8F7F4" stroke="#589A91"/>
-      <text x="427" y="414">Clinical Evidence<tspan x="427" dy="28">Retrieval Agent</tspan></text>
-    </g>
-    <g id="clinical-risk-review-agent">
-      <rect x="738" y="380" width="290" height="79" rx="14" fill="#FFF4E1" stroke="#BA904D"/>
-      <text x="883" y="414">Clinical Risk Review<tspan x="883" dy="28">Agent</tspan></text>
-    </g>
-    <g id="differential-diagnosis-agent">
-      <rect x="266" y="578" width="322" height="79" rx="14" fill="#F2EEFA" stroke="#9982BA"/>
-      <text x="427" y="612">Differential Diagnosis<tspan x="427" dy="28">Agent</tspan></text>
-    </g>
-    <g id="evidence-verification-agent">
-      <rect x="457" y="733" width="306" height="78" rx="14" fill="#EAF6EE" stroke="#729D84"/>
-      <text x="610" y="767">Evidence Verification<tspan x="610" dy="28">Agent</tspan></text>
-    </g>
-  </g>
-
-  <g id="main-flow-labels" font-family="Liberation Sans, Arial, sans-serif"
-     font-size="22" fill="#35495F">
-    <text x="440" y="315" text-anchor="middle">Case context</text>
-    <text x="787" y="315" text-anchor="middle">Measurements</text>
-    <text x="627" y="566">Case facts</text>
-    <text x="354" y="512" text-anchor="end">Evidence<tspan x="354" dy="24">passages</tspan></text>
-    <text x="446" y="689">Diagnostic suggestions</text>
-    <text x="786" y="689" text-anchor="middle">Risk findings</text>
-    <text x="629" y="884">Review summary</text>
-  </g>
-
-  <g id="conditional-flow-labels" font-family="Liberation Sans, Arial, sans-serif" font-size="21">
-    <text x="250" y="102" fill="#46627F" text-anchor="middle">New or corrected case data</text>
-    <text x="506" y="499" fill="#46627F">Focused<tspan x="506" dy="23">query</tspan><tspan x="506" dy="21" font-size="18">(if needed)</tspan></text>
-    <text x="955" y="939" fill="#80531C" text-anchor="middle">Early alert (if indicated)</text>
-  </g>
+ </g>
+ <defs>
+  <clipPath id="p40fa08bad9">
+   <rect x="0" y="0" width="408" height="256"/>
+  </clipPath>
+ </defs>
 </svg>
