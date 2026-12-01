@@ -2,7 +2,7 @@
 
 | التاريخ | الإصدار |
 | --- | --- |
-| 2026/12/01 | [الفصل الثالث — Literature Review](6165Fyp1_Chapter3_Literature_Review_2026-12-01.zip) · **الإصدار الحالي** ويضم الفصول الثلاثة. |
+| 2026/12/01 | [الفصل الثالث — Literature Review](6165Fyp1_Chapter3_Literature_Review_2026-12-01.zip) · النسخة الموسعة من الفصول الثلاثة قبل جولة اختصار الخلفية والأدبيات. |
 | 2026/12/01 | [الفصل الثاني — Background Information](6165Fyp1_Chapter2_Background_Information_2026-12-01.zip) · لقطة تاريخية بعد فصل الخلفية. |
 | 2026/12/01 | [الفصل الأول — Introduction](6165Fyp1_Chapter1_Introduction_2026-12-01.zip) · لقطة تاريخية بعد المقدمة. |
 
