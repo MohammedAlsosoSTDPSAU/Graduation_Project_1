@@ -1,149 +1,73 @@
-\FypOutline{FYPCh3}{0}{12}{21}{\hspace*{0bp}\bfseries Chapter 3 – }{Literature Review}
+\FypCompactHead{FYPCh3}{0}{0}{0}{Chapter 3 – }{Literature Review}
 
-\vspace{16bp}
+\FypCompactHead{FYPSec3_1}{1}{10}{8}{3.1\quad }{Review of Literature}
 
-{\leftskip=12bp\FypBody{This chapter reviews clinical decision support and recent systems that use language models, external evidence, or multiple agents. The comparison considers what each system receives, what it returns, how it was evaluated, and what its results can tell us about the proposed physician review workflow.}}
+\FypCompactText{18}{This focused review covers clinical decision support, evidence retrieval, agent coordination, and risk review. It began with the project's core papers and the reviews and resources from Sutton and AHRQ. Published studies, benchmarks, design papers, and guidance are interpreted according to what each evaluates or describes~\cite{sutton2020cdss,ahrq}.}
 
-\vspace{6bp}
+\FypCompactHead{FYPSec3_2}{1}{10}{8}{3.2\quad }{Existing Systems and Frameworks}
 
-\FypOutline{FYPSec3_1}{1}{12}{21}{\hspace*{12bp}\bfseries 3.1 }{Review of Literature}
+\FypCompactHead{FYPSub3_2_1}{2}{23}{5}{3.2.1\quad }{Decision Support and Language Models}
 
-{\leftskip=12bp\FypBody{The literature covers different kinds of work. Controlled studies test how a tool or workflow affects a measured task. Benchmarks test system performance on defined examples. Framework papers describe how components can be organized. Guidelines and standards explain expectations for use or reporting. These sources can inform the same project while supporting different conclusions.}}
+\FypCompactBullet{31}{\textbf{Decision support in care}. Kwan et al. found that computerized decision support improved targeted care processes on average, with substantial variation. A Kenyan primary-care trial by Agweyu et al. found similar treatment-failure rates with its generative tool and usual care. These studies measure different outcomes~\cite{kwan,agweyu}.}
 
-\vspace{6bp}
+\FypCompactBullet{31}{\textbf{Clinical reasoning tasks}. Singhal et al. reported performance on medical question answering. Hager et al. found difficulties with gathering facts and following guidelines in simulated decisions. MediQ and AgentClinic test the interaction needed to gather facts. Machcha et al. examine whether medical models abstain when information is insufficient~\cite{singhal,hager,mediq,agentclinic,machcha}.}
 
-\FypOutline{FYPSub3_1_1}{2}{12}{19}{\hspace*{30bp}3.1.1 }{Scope and Source Selection}
+\FypCompactBullet{31}{\textbf{Physician and AI review}. Goh et al. found no significant improvement in vignette reasoning scores when clinicians gained access to an LLM. Everett et al. evaluated structured collaboration in a different task. These studies support specifying the information and review steps given to each participant~\cite{goh,everett}.}
 
-{\leftskip=12bp\FypBody{This focused review began with the project's eight core papers, the clinical decision support review by Sutton and colleagues, and the Agency for Healthcare Research and Quality (AHRQ) resource~\cite{sutton2020cdss,ahrq}. Searches in PubMed, publisher sites, and AI conference proceedings added studies on diagnostic workflows, evidence retrieval and attribution, agent coordination, and risk review. Priority was given to original studies that described the task, input, output, and evaluation setting. Earlier foundational works were retained when they clarified a method used in more recent systems.}}
+\FypCompactHead{FYPSub3_2_2}{2}{23}{5}{3.2.2\quad }{Retrieval and Claim Support}
 
-\vspace{6bp}
+\FypCompactBullet{31}{\textbf{RAG, MedRAG and ALCE}. Lewis et al. introduced retrieval-augmented generation. MedRAG compares retrieval choices on medical questions. ALCE separately evaluates whether citations support generated statements~\cite{rag,medrag,alce}.}
 
-{\leftskip=12bp\FypBody{When both a manuscript and a published record were available, the published record was used for identification. A preprint or a conceptual paper was used for what it describes. Numerical findings were taken from the original study or its official abstract when the task and comparison were clear. The scope is a focused review for the project. Its conclusions refer to the studies examined and the conditions of their evaluations.}}
+\FypCompactBullet{31}{\textbf{Guideline-based second opinion}. Hawashin et al. combine guideline retrieval with model outputs. On four simulated respiratory cases, their method led on mean text similarity and tied the strongest individual model on the reported agreement F1. The test provides a small, specific example~\cite{hawashin}.}
 
-\vspace{6bp}
+\FypCompactHead{FYPSub3_2_3}{2}{23}{5}{3.2.3\quad }{Agent Coordination}
 
-\FypContinuation
+\FypCompactBullet{31}{\textbf{MDAgents and MedAgentBoard}. MDAgents varies collaboration with case complexity. MedAgentBoard evaluates multiple approaches across several medical tasks, with results that vary by task~\cite{mdagents,medboard}.}
 
-\FypOutline{FYPSec3_2}{1}{12}{21}{\hspace*{12bp}\bfseries 3.2 }{Existing Systems and Frameworks}
+\FypCompactBullet{31}{\textbf{Benchmark and workload studies}. Liu et al. observed modest gains with higher token use and latency in their evaluated systems. Klang et al. found that orchestration preserved accuracy better as batch workloads grew in their tasks. The two studies differ in task and workload~\cite{liubench,klang_workload}.}
 
-\FypOutline{FYPSub3_2_1}{2}{12}{19}{\hspace*{30bp}3.2.1 }{Clinical Decision Support Systems}
+\FypCompactBullet{31}{\textbf{Workflow design}. Dinc and Ardic describe planning, action, reflection, and memory. Raposo discusses reviewable clinical orchestration. Yao and Yu survey clinical workflows and their handoffs. Project 472 provides a hospital front-desk example, with a related conference study on design patterns~\cite{parm,raposo,yao_agents,imsa}.}
 
-{\leftskip=12bp\FypBody{Conventional systems can deliver reminders, alerts, or patient-specific information through a clinician's existing workflow~\cite{sutton2020cdss,ahrq}. In a meta-analysis of controlled trials, Kwan and colleagues found an average absolute increase of 5.8 percentage points in the proportion of patients receiving the desired care process, with substantial variation across the studies~\cite{kwan}. Care-process measures and health outcomes answer different questions. A system that changes whether a step is taken still needs a separate evaluation of what that change means for patients.}}
+\FypCompactBullet{31}{\textbf{Multimodal frameworks}. Saisanthiya et al. and Balakrishnan et al. separate processing, reasoning, explanation, and validation for systems that include images. Their data and endpoints differ from a text-based evidence review. The Saisanthiya paper gives limited detail on linking datasets and reports inconsistent baseline scores in two figures~\cite{axai,haemr,xai_limits}.}
 
-\vspace{6bp}
+\FypCompactBullet{31}{\textbf{Hybrid clinical framework}. Jaswanth and Rani describe predictive models, agent actions, and retrieval. The stated performance targets require a documented evaluation setting before use in a comparison~\cite{jaswanth}.}
 
-{\leftskip=12bp\FypBody{An implemented generative AI system also illustrates why evaluation setting matters. In a pragmatic cluster-randomized trial in Kenyan primary care, Agweyu and colleagues found similar rates of treatment failure with access to the system and with usual care. The reported proportions were 2.2\% and 2.0\%, respectively, and the adjusted primary comparison was not statistically significant~\cite{agweyu}. The trial evaluated a particular tool and setting. It provides a reason to distinguish the performance of a prototype on simulated cases from an effect on care.}}
+\FypCompactHead{FYPSub3_2_4}{2}{23}{5}{3.2.4\quad }{Early Warning and Prediction}
 
-\vspace{6bp}
+\FypCompactBullet{31}{\textbf{Triage and current observations}. WHO triage guidance addresses assessment priority. NEWS2 uses current observations in deterioration assessment. Bedoya et al. found limited impact of a NEWS-based alert on the primary outcome in their deployment. Thamma's simulation separates diagnosis, triage, and treatment roles~\cite{who,news2,bedoya,thamma}.}
 
-{\leftskip=12bp\FypBody{Language models can answer medical questions and produce coherent explanations~\cite{singhal}. Hager and colleagues evaluated models on a simulated decision process using real records for four abdominal conditions. They found difficulty with clinical information gathering, guideline adherence, and changes in how information was presented~\cite{hager}. This setting is more demanding than selecting an answer after reading a complete question. It also shows why a model should identify which facts are still needed instead of filling gaps in the record.}}
+\FypCompactBullet{31}{\textbf{Prediction models}. Chen et al. use intensive-care variables from eICU. Niu et al. use longitudinal records for risk prediction. Applying a forecast to another setting requires a defined group, outcome, time horizon, and separate evaluation~\cite{chen_icu,niu,tripod}.}
 
-\vspace{6bp}
+\FypCompactBullet{31}{\textbf{Calculator use}. Goodell et al. found fewer arithmetic errors on their test tasks when models used a calculator. Tool choice and the validity of inputs remain separate questions~\cite{goodell}.}
 
-\FypContinuation
+\FypCompactHead{FYPSec3_3}{1}{10}{8}{3.3\quad }{Advantages and Limitations of Existing Systems}
 
-{\leftskip=12bp\FypBody{Goh and colleagues tested diagnostic reasoning with clinical vignettes in a randomized trial of 50 physicians. Access to a language model did not significantly improve diagnostic reasoning scores compared with conventional resources~\cite{goh}. Everett and colleagues evaluated a more structured collaboration in a randomized study with 70 clinicians. It combined separate assessments and a synthesis. Diagnostic accuracy was 85\% and 82\% in the two collaboration workflows and 75\% with conventional resources. Accuracy of AI alone was 90\%, with no statistically significant difference from the collaboration arms~\cite{everett}. The studies used different tasks and endpoints. Both illustrate why the order of review and the information available to the clinician need to be documented.}}
+\FypCompactText{18}{Table 3.1 summarizes what representative designs contribute and where their results apply.}
 
-\vspace{6bp}
+\FypReportTableStart{FYPTab_comparison}{What selected studies establish}
 
-{\leftskip=12bp\FypBody{Partial information presents another challenge. In MediQ, Li and colleagues evaluated medical reasoning when the model had to ask questions to obtain relevant facts~\cite{mediq}. Machcha and colleagues found that medical models often answered cases designed to be unanswerable, including when they expressed high confidence~\cite{machcha}. These results support a specific design choice for this project. A missing observation can appear as a question for the physician, and insufficient evidence can be made visible in the summary. The physician can then address the missing item or judge the remaining suggestions in light of it.}}
+\begin{tabular}{>{\raggedright\arraybackslash}p{100bp}>{\raggedright\arraybackslash}p{134bp}>{\raggedright\arraybackslash}p{144bp}}
 
-\vspace{6bp}
+\hline\rowcolor{FypTableHead} \textbf{Work} & \textbf{Contribution} & \textbf{Limit of the evidence}\tabularnewline\hline
 
-\FypOutline{FYPSub3_2_2}{2}{12}{19}{\hspace*{30bp}3.2.2 }{Agentic Systems and Evidence Retrieval}
+Conventional CDSS~\cite{kwan} & Measured changes in target care processes. & Effects varied across trials.\tabularnewline\hline
 
-{\leftskip=12bp\FypBody{Retrieval-augmented generation makes external passages available to the model~\cite{rag}. Xiong and colleagues benchmarked different combinations of models, retrievers, and corpora on medical question answering~\cite{medrag}. Their work shows that the choice of source collection and retriever belongs in the evaluation. For a physician-facing report, a second question is whether an individual statement is supported by its cited passage. Gao and colleagues evaluated that property separately from answer quality in their work on generating text with citations~\cite{alce}. A case may retrieve a passage on the right topic and still require a check of the population or conditions it covers.}}
+Interactive benchmarks~\cite{mediq,agentclinic} & Require the system to obtain facts in stages. & Simulations measure specific tasks.\tabularnewline\hline
 
-\vspace{6bp}
+MedRAG and ALCE~\cite{medrag,alce} & Evaluate retrieval and claim support. & Citation checks apply to the generated statements tested.\tabularnewline\hline
 
-\FypContinuation
+Second opinion~\cite{hawashin} & Pairs guideline retrieval with review. & Four simulated respiratory cases.\tabularnewline\hline
 
-{\leftskip=12bp\FypBody{Hawashin and colleagues proposed a second-opinion system that retrieves guideline passages and combines model outputs~\cite{hawashin}. They compared it with individual models with and without retrieval. In four simulated respiratory cases, the system had the highest mean text similarity to guideline-derived answers. On an automated measure of agreement with those answers, it tied the strongest individual model at an F1 score of 0.86. F1 combines precision and recall. These measures describe different properties of the responses. The small sample and automatic judgments limit what can be inferred about other conditions or clinical use.}}
+Multi-agent studies~\cite{mdagents,medboard,liubench,klang_workload} & Compare workflows or workloads. & Quality, latency, and cost vary with the setup.\tabularnewline\hline
 
-\vspace{6bp}
+Risk and calculation~\cite{news2,goodell} & Use defined observations and calculations. & Inputs and applicability need separate checks.\tabularnewline\hline
 
-{\leftskip=12bp\FypBody{MDAgents adjusts the way models collaborate according to the complexity of a case. Kim and colleagues reported the strongest performance on seven of the ten benchmarks included in their comparison~\cite{mdagents}. Zhu and colleagues used MedAgentBoard to compare multi-agent, single-model, and conventional methods across different medical tasks. The preferred approach varied with the task~\cite{medboard}. For this project, assigning preparation, retrieval, diagnostic suggestions, risk review, and verification to five roles makes their outputs testable individually. Benchmark results about collaboration do not determine the best number of agents for this workflow.}}
-
-\vspace{6bp}
-
-{\leftskip=12bp\FypBody{The planning, action, reflection, and memory (PARM) viewpoint by Dinc and Ardic offers a way to describe an agent's behavior and its boundaries~\cite{parm}. Raposo's manuscript develops the idea of orchestration around decisions that clinicians can revisit~\cite{raposo}. The report by the authors of project 472 shows a system in which agents coordinate hospital front-desk tasks. Their subsequent conference study examines multi-agent design patterns in healthcare~\cite{imsa}. These works help frame coordination, tool use, and review. The methods and endpoints for testing a clinical evidence summary need to fit that summary and the clinician who reviews it.}}
-
-\vspace{6bp}
-
-\FypContinuation
-
-{\leftskip=12bp\FypBody{Saisanthiya and colleagues propose an agentic explainable AI framework for structured records, text, and medical images~\cite{axai}. Their workflow assigns separate functions to data processing, reasoning, risk, explanation, and validation. The separation of a proposed recommendation, its explanation, and a check before release informs our design. Their evaluation names several record and image datasets, with limited detail on how cases and splits were linked. Figures 2 and 3 in their article also give different ROC–AUC values for named baselines. These reporting limits make the architecture more informative for the project than the reported scores.}}
-
-\vspace{6bp}
-
-{\leftskip=12bp\FypBody{Balakrishnan and colleagues similarly describe a multimodal design that harmonizes records and images, performs reasoning, generates explanations, and validates decisions~\cite{haemr}. In both approaches, attributing a classifier's result to features serves a different purpose from tracing a generated statement to a source note or guideline passage. The clinician needs to know what kind of explanation is being shown and what question it answers~\cite{xai_limits}. The present prototype uses recorded measurements and written reports. Direct interpretation of images or waveforms would require data and evaluation suited to those inputs.}}
-
-\vspace{6bp}
-
-{\leftskip=12bp\FypBody{Jaswanth and Rani propose combining predictive models, agent actions, retrieval, and explanation~\cite{jaswanth}. Their paper illustrates how separate procedures can check data and query guidelines. Its evaluation section also states performance targets, including about 95\% diagnostic accuracy and a subsecond response. Those figures need a clearly described test set and measurement protocol before they can be used as a comparison. The proposed framework uses the useful separation of responsibilities and defines separate tests for extraction, retrieval, and support.}}
-
-\vspace{6bp}
-
-\FypContinuation
-
-\FypOutline{FYPSub3_2_3}{2}{12}{19}{\hspace*{30bp}3.2.3 }{Early Warning and Prognostic Systems}
-
-{\leftskip=12bp\FypBody{WHO triage guidance concerns the priority of assessment at the point of access~\cite{who}. The Royal College of Physicians' NEWS2 uses routinely recorded observations to support recognition of potential deterioration~\cite{news2}. Bedoya and colleagues evaluated deployment of a NEWS-based alert in hospital care and found limited impact on the primary clinical outcome in their setting~\cite{bedoya}. An alert needs suitable observations, a clear explanation, and a defined place in the clinical workflow.}}
-
-\vspace{6bp}
-
-{\leftskip=12bp\FypBody{Thamma's simulation-based article assigns separate roles for diagnosis, triage, and treatment~\cite{thamma}. Separating these activities highlights that their inputs and outputs differ. The proposed clinical risk review can use a recorded intake priority as context and surface an early indicator when the data needed for the check are present. The clinician retains responsibility for the intake priority and the response to any finding.}}
-
-\vspace{6bp}
-
-{\leftskip=12bp\FypBody{Chen and colleagues describe agents that use laboratory, vital-sign, and contextual data from the eICU database to support intensive-care predictions~\cite{chen_icu}. Niu and colleagues study explainable prediction using longitudinal records in two data sets~\cite{niu}. These works illustrate specialized risk models with outputs defined for their datasets and targets. A future forecast in this project would need a stated population, outcome, and time horizon, with a tool evaluated for that use~\cite{tripod}.}}
-
-\vspace{6bp}
-
-{\leftskip=12bp\FypBody{Goodell and colleagues found that giving language models a calculator tool reduced arithmetic errors on their clinical calculation tasks~\cite{goodell}. Selection of the appropriate tool and correct values remains a separate check. A risk finding in this project should therefore identify its source observations, units, times, and the configured check. When a required field is absent, the prototype can show that the check could not be completed.}}
-
-\vspace{6bp}
-
-\FypContinuation
-
-\FypOutline{FYPSec3_3}{1}{12}{21}{\hspace*{12bp}\bfseries 3.3 }{Comparison and Limitations}
-
-{\leftskip=12bp\FypBody{Table 3.1 compares representative studies by the task and what the evaluation supports. Exam questions, simulated reviews, retrospective records, and patient outcomes each give information about a different part of a system.}}
-
-\vspace{6bp}
-
-\FypReportTableStart{FYPTab_comparison}{Representative studies and how their findings inform the project}
-\begin{tabular}{>{\raggedright\arraybackslash}p{95bp}>{\raggedright\arraybackslash}p{125bp}>{\raggedright\arraybackslash}p{158bp}}
-\hline\rowcolor{FypTableHead} \textbf{Study} & \textbf{Task and evaluation} & \textbf{Relevance and limit}\tabularnewline\hline
-Kwan et al. \mbox{\cite{kwan}} & Controlled trials of clinical decision support & Shows variation in effects on care processes.\tabularnewline\hline
-Goh and Everett \mbox{\cite{goh,everett}} & Physicians using AI in different diagnostic review tasks & Shows the value of defining the review procedure and what is measured.\tabularnewline\hline
-MedRAG and Gao et al. \mbox{\cite{medrag,alce}} & Medical question answering and citation support & Motivates separate checks for retrieval and support for individual claims.\tabularnewline\hline
-Hawashin et al. \mbox{\cite{hawashin}} & Guideline retrieval and second opinion on four simulated cases & Provides a close workflow example. The sample is small and specific.\tabularnewline\hline
-MDAgents and MedAgentBoard \mbox{\cite{mdagents,medboard}} & Different medical tasks and ways of organizing agents & Provides examples of evaluation choices. Results vary with task and design.\tabularnewline\hline
-Saisanthiya et al. \mbox{\cite{axai}} & Multimodal CDSS framework with explanation and validation & Informs the separation of responsibilities. Uses a different data and prediction setup.\tabularnewline\hline
-Chen et al. \mbox{\cite{chen_icu}} & Intensive-care risk prediction using eICU variables & Shows the role of defined inputs and outcomes. Results are specific to intensive care.\tabularnewline\hline
 \end{tabular}\par\end{minipage}\par\vspace{6bp}
 
-{\leftskip=12bp\FypBody{The literature supports evaluating retrieval, claim support, and clinician interaction separately. A higher score on a question-answering benchmark establishes an advantage for the tested task. It leaves open whether a physician can verify an individual suggestion and whether the workflow responds correctly when the case changes. The same distinction applies to an alert that matches a predefined criterion and the downstream effect of that alert in practice.}}
+\FypCompactHead{FYPSec3_4}{1}{10}{8}{3.4\quad }{Design Implications}
 
-\vspace{6bp}
+\FypCompactBullet{18}{\textbf{Traceable outputs}. Keep the case facts and evidence behind each suggestion available for inspection. Check the claim against its cited passage and retain the evidence in its original language~\cite{alce,arabic}.}
 
-\FypContinuation
+\FypCompactBullet{18}{\textbf{Separate checks}. Test extraction, retrieval, claim support, risk findings, and corrected-case behavior individually. Compare quality with latency and resource use when comparing workflows~\cite{liubench,klang_workload}.}
 
-\FypOutline{FYPSub3_3_1}{2}{12}{19}{\hspace*{30bp}3.3.1 }{Design Implications for This Project}
-
-{\leftskip=12bp\FypBody{The reviewed studies motivate four choices for the initial prototype. First, keep observations traceable to their notes, times, and case version. When a record is incomplete or changes, show what is missing and recheck the affected outputs. Second, retrieve from a versioned reference collection and check which case facts and passages actually support each displayed suggestion. A check can indicate support, disagreement, or a remaining gap so that the physician can inspect it~\cite{mediq,medrag,alce}.}}
-
-\vspace{6bp}
-
-{\leftskip=12bp\FypBody{Third, give the risk branch its own inputs and checks, and present any finding with the rule and measurements that led to it. Record why a check could not be completed when the necessary inputs are unavailable. Fourth, assess the workflow's outputs on simulated cases before expanding the scope. Evaluation can check the extracted facts, the passages retrieved for a question, the support for each displayed claim, the handling of updated case data, and the results of defined risk checks. DECIDE-AI describes different considerations for future evaluation in live clinical settings~\cite{goodell,decide}.}}
-
-\vspace{6bp}
-
-{\leftskip=12bp\FypBody{The background chapter presents Arabic and English as part of the prototype's design. Abouzahir and colleagues report differences between the two languages on medical language tasks~\cite{arabic}. A useful project test is to run equivalent case notes in both languages and check that the recorded time, unit, and negation have the same meaning. The evidence passage should remain available in its original language.}}
-
-\vspace{6bp}
-
-{\leftskip=12bp\FypBody{The five-agent design is a proposed way to organize this work. The studies reviewed offer precedents for its individual components and measures. Chapter 4 describes how these components are connected and how the prototype can be tested. Final clinical interpretation remains with the physician.}}
-
-\vspace{6bp}
+\FypCompactBullet{18}{\textbf{Evaluation scope}. Use simulated case review to assess the prototype. Live clinical evaluation requires attention to workflow, users, and outcomes. Saudi digital-health guidance provides local context for assessing intended use in a future deployment~\cite{decide,sfda_digital}.}

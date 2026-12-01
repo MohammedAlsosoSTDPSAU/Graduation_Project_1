@@ -12,13 +12,13 @@
 \FypOutline{FYPSec4_2}{1}{12}{21}{\hspace*{12bp}\bfseries 4.2 }{Architecture and Case Review Workflow}
 % Write this section after reviewing the project report guide.
 \FypOutline{FYPSub4_2_1}{2}{12}{19}{\hspace*{30bp}4.2.1 }{Workflow Coordination and Case State}
-{\leftskip=12bp\FypBody{Figure 4.1 shows how information moves among the five agents and how the physician can review an updated case.}}
-\FypIllustration{FYPFig_workflow}{Proposed workflow of the five clinical decision support agents}{workflow.pdf}{408.00bp}{338.44bp}
-\FypOutline{FYPSub4_2_2}{2}{12}{19}{\hspace*{30bp}4.2.2 }{Triage, Alerts, and Physician Review}
-% Write this section after reviewing the project report guide.
-\FypOutline{FYPSub4_2_3}{2}{12}{19}{\hspace*{30bp}4.2.3 }{Case Updates and Partial Results}
-% Write this section after reviewing the project report guide.
+\FypCompactText{31}{A deterministic orchestrator checks input structure and routes the five agents. Each run reads one case version. Figure 4.1 shows the two paths that follow case preparation.}
+\FypIllustration{FYPFig_workflow}{Case review with separate diagnostic and early-alert paths}{workflow.pdf}{408bp}{256bp}
 \FypContinuation
+\FypOutline{FYPSub4_2_2}{2}{12}{19}{\hspace*{30bp}4.2.2 }{Triage, Alerts, and Physician Review}
+\FypCompactText{31}{A configured risk check can produce an early alert after validation of its rule, observations, and case version. The diagnostic path and semantic verification continue independently. The physician reviews the alert and its basis.}
+\FypOutline{FYPSub4_2_3}{2}{12}{19}{\hspace*{30bp}4.2.3 }{Case Updates and Partial Results}
+\FypCompactText{31}{A physician correction creates a new case version and starts a new review. Results from earlier versions remain available in the history. The display gate checks the case version and run before publishing a result.}
 \FypOutline{FYPSec4_3}{1}{12}{21}{\hspace*{12bp}\bfseries 4.3 }{Agent Roles and Responsibilities}
 % Write this section after reviewing the project report guide.
 \FypOutline{FYPSub4_3_1}{2}{12}{19}{\hspace*{30bp}4.3.1 }{Case Preparation Agent}
