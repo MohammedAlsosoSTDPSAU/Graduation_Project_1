@@ -1,0 +1,84 @@
+\documentclass[12pt,letterpaper]{report}
+\usepackage[letterpaper,left=90bp,right=90bp,top=27bp,bottom=72bp,footskip=33.6bp]{geometry}
+\usepackage{graphicx}
+\usepackage{eso-pic}
+\usepackage[table]{xcolor}
+\usepackage{fontspec}
+\usepackage{array}
+\usepackage[unicode,hidelinks,hypertexnames=false]{hyperref}
+\setmainfont{Times New Roman}
+\newfontfamily\FypArial{Arial}
+\newfontfamily\FypArabic[Script=Arabic,Language=Arabic]{Times New Roman}
+\IfFontExistsTF{Book Antiqua}{\newfontfamily\FypBook{Book Antiqua}}{\newfontfamily\FypBook{Noto Serif}}
+\TeXXeTstate=1
+\definecolor{psauRed}{HTML}{632423}
+\setlength{\parindent}{0bp}
+\setlength{\parskip}{0bp}
+\setlength{\tabcolsep}{0bp}
+\raggedbottom
+\frenchspacing
+\pretolerance=100
+\tolerance=1600
+\emergencystretch=1em
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\newcommand{\FypAR}[1]{\beginR{\FypArabic #1}\endR}
+\newcommand{\FypBody}[1]{{\fontsize{12bp}{20.7bp}\selectfont\noindent #1\par}}
+\newcommand{\FypBodyAR}[1]{{\fontsize{12bp}{20.7bp}\selectfont\raggedleft\noindent\beginR\FypArabic #1\endR\par}}
+\newcommand{\FypCenter}[4]{{\centering\color{#3}\fontsize{#1bp}{#2bp}\selectfont
+  \noindent\strut #4\par}}
+\newcommand{\FypCoverPoint}[3]{\AtPageUpperLeft{%
+  \put(\LenToUnit{#1bp},\LenToUnit{-#2bp}){#3}}}
+\newcommand{\FypLeftHeader}[2]{\FypCoverPoint{74}{#1}{%
+  \color{psauRed}\FypArial\fontsize{10bp}{12bp}\selectfont\bfseries #2}}
+\newcommand{\FypRightHeader}[2]{\FypCoverPoint{522}{#1}{%
+  \makebox[0bp][r]{\color{psauRed}\fontsize{14bp}{15.5bp}\selectfont\bfseries\FypAR{#2}}}}
+\newcommand{\FypCoverAt}[5]{\AtPageUpperLeft{%
+  \put(\LenToUnit{90.1bp},\LenToUnit{\dimexpr-#1bp+#2bp*68/100\relax}){%
+    \parbox[t]{432bp}{#3\color{#4}\fontsize{#2bp}{20.7bp}\selectfont#5\par}}}}
+\newcommand{\FypMark}[3]{\phantomsection\label{#1}\pdfbookmark[#2]{#3}{#1}}
+\newcommand{\FypFront}[3]{\vspace*{69.4bp}\FypMark{#2}{0}{#3}%
+  \FypCenter{12}{18}{black}{\bfseries #1}\vspace{9.1bp}}
+\newcommand{\FypContentsLine}[7]{%
+  {\fontsize{12bp}{#4bp}\selectfont
+   \setbox0=\hbox to\linewidth{\hspace*{#1bp}%
+     \makebox[#2bp][l]{#3}#5\hyperref[#6]{#7}%
+     \cleaders\hbox to 3bp{\hss.\hss}\hfill\pageref*{#6}}%
+   \ht0=\dimexpr#4bp-3bp\relax\dp0=3bp
+   \nointerlineskip\box0}}
+\newcommand{\FypOutline}[6]{%
+  \ifcase#2\refstepcounter{chapter}\or\refstepcounter{section}\or\refstepcounter{subsection}\fi
+  \FypMark{#1}{#2}{#6}%
+  {\fontsize{#3bp}{#4bp}\selectfont\noindent\strut #5#6\par}}
+\newcommand{\FypBack}[2]{\FypMark{#1}{0}{#2}%
+  {\fontsize{12bp}{21bp}\selectfont\noindent\strut\bfseries #2\par}}
+\newcommand{\FypAbbrevRow}[2]{#1 & #2\tabularnewline[3.6bp]}
+\makeatletter
+\renewcommand{\ps@plain}{%
+  \let\@oddhead\@empty\let\@evenhead\@empty
+  \def\@oddfoot{\reset@font\hfil\fontsize{10bp}{12bp}\selectfont\thepage\hfil}%
+  \let\@evenfoot\@oddfoot}
+\newcommand{\FypReadList}[1]{\begingroup\@starttoc{#1}\endgroup}
+\makeatother
+
+\definecolor{FypTableHead}{HTML}{EDF2F6}
+\definecolor{FypTableRule}{HTML}{BAC7D2}
+\newcommand{\FypContinuation}{\clearpage\vspace*{43bp}}
+\newcommand{\FypAssetRow}[3]{%
+  \noindent\begin{tabular}{@{}p{75bp}p{321bp}p{36bp}@{}}
+  \hyperref[#3]{#1} & \hyperref[#3]{#2} & \pageref*{#3}
+  \end{tabular}\par\vspace{4bp}}
+\newcommand{\FypIllustration}[5]{%
+  \par\noindent\hspace*{12bp}\begin{minipage}{408bp}
+  \refstepcounter{figure}\label{#1}
+  \addtocontents{lof}{\protect\FypAssetRow{\thefigure}{#2}{#1}}
+  \centering\includegraphics[width=#4,height=#5]{Figures/#3}\par\vspace{4bp}
+  {\fontsize{11bp}{15bp}\selectfont\textbf{Figure \thefigure}\quad #2\par}
+  \end{minipage}\par\vspace{6bp}}
+\newcommand{\FypReportTableStart}[2]{%
+  \par\noindent\hspace*{12bp}\begin{minipage}{408bp}
+  \refstepcounter{table}\label{#1}
+  \addtocontents{lot}{\protect\FypAssetRow{\thetable}{#2}{#1}}
+  \fontsize{11bp}{15bp}\selectfont\textbf{Table \thetable}\quad #2\par\vspace{4bp}
+  \setlength{\tabcolsep}{5bp}\renewcommand{\arraystretch}{1.16}
+  \arrayrulecolor{FypTableRule}}
