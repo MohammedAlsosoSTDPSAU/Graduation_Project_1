@@ -1,0 +1,315 @@
+\FypOutline{FYPCh2}{0}{12}{21}{\hspace*{0bp}\bfseries Chapter 2 – }{Background Information}
+
+\vspace{16bp}
+
+{\leftskip=12bp\FypBody{This chapter introduces the clinical and computing concepts behind the proposed framework. Simulated examples illustrate case preparation, evidence retrieval, verification, and physician review.}}
+
+\vspace{6bp}
+
+\FypOutline{FYPSec2_1}{1}{12}{21}{\hspace*{12bp}\bfseries 2.1 }{Clinical Decision Support Systems (CDSSs)}
+
+{\leftskip=12bp\FypBody{A clinical decision support system presents patient information and clinical knowledge during a decision. Common forms include reminders, alerts, reference links, and summaries. The message is useful when it reaches the clinician at a point when it can inform a decision~\cite{sutton2020cdss}.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{A rule can check whether a required observation is present, while a language model can help organize notes or present possible explanations. The proposed summary brings case facts, supporting passages, missing information, and risk findings to the physician for review.}}
+
+\vspace{6bp}
+
+\FypOutline{FYPSub2_1_1}{2}{12}{19}{\hspace*{30bp}2.1.1 }{Differential Diagnosis and Clinical Evidence}
+
+{\leftskip=12bp\FypBody{A differential diagnosis is a set of plausible explanations considered as a case develops. The diagnostic process is iterative. New history, examination findings, and test results can change which explanations fit the case~\cite{diagnosis}. For a patient with a new cough, for example, the timing of its onset may help the physician compare explanations. If the onset is unclear, the summary should record that gap and explain what information would help clarify it.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{A dated note or measured value is a case fact. A guideline passage provides knowledge that may apply to that fact. The summary shows how the passage relates to the suggestion, whether it applies to the encounter, and which case facts are conflicting or missing.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSub2_1_2}{2}{12}{19}{\hspace*{30bp}2.1.2 }{Triage, Early Warning, and Prognosis}
+
+{\leftskip=12bp\FypBody{Triage establishes the urgency with which people should receive assessment or care. The World Health Organization's triage guidance describes sorting by acuity at the point of access~\cite{who}. Early warning concerns signs in available observations that may merit prompt attention. NEWS2 is an example of a defined early warning score based on routinely recorded physiological observations~\cite{news2}. Prognosis estimates the likelihood of a specified outcome over a stated period for a defined population~\cite{tripod}.}}
+
+\vspace{6bp}
+
+\FypReportTableStart{FYPTab_risk}{Triage, early warning, and prognosis}
+\begin{tabular}{>{\raggedright\arraybackslash}p{83bp}>{\raggedright\arraybackslash}p{127bp}>{\raggedright\arraybackslash}p{168bp}}
+\hline\rowcolor{FypTableHead} \textbf{Function} & \textbf{Question answered} & \textbf{Place in the project}\tabularnewline\hline
+Triage & How urgent is the initial assessment? & Record the care team's intake priority when available.\tabularnewline\hline
+Early warning & Is there a sign of risk in the current observations? & Check an indicated finding when its required data are present.\tabularnewline\hline
+Prognosis & What outcome could occur within a defined period? & Consider later with an appropriate validated tool and data.\tabularnewline\hline
+\end{tabular}\par\end{minipage}\par\vspace{6bp}
+
+{\leftskip=12bp\FypBody{An intake priority, an early warning indicator, and a future risk estimate can refer to the same person while answering different questions. In the proposed design, an intake priority already assigned by staff can be included as context. During the review, the risk branch can draw attention to a configured indicator when the measurements needed for that check are available. The clinician can review that finding as the evidence and diagnosis branches continue.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{Suppose the simulated record lacks the time of a measurement required by a risk check. A useful output is that the check cannot be completed from the recorded observations, with the missing time identified. A future prognostic component would require a separate validated tool, a stated outcome and time horizon, and an assessment of whether its starting data and target population match the proposed use~\cite{tripod}. The chapter uses these concepts to define the scope of the design.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSec2_2}{1}{12}{21}{\hspace*{12bp}\bfseries 2.2 }{Large Language Models (LLMs)}
+
+{\leftskip=12bp\FypBody{A large language model learns patterns in language from training data. A model that generates text receives tokens, which can represent whole words, parts of words, or punctuation. Given the available context, it predicts a next token and repeats the process to produce an answer. Transformer attention lets the model relate positions in the input, such as a symptom and a modifier that occurs elsewhere in a sentence~\cite{transformer}.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{The context includes the task instruction, selected case facts, and any evidence passages provided for that task. A model has a finite context window. Giving a node a focused portion of the case makes it easier to see what information was available when it produced its output. A large window is useful when relevant evidence must be compared, while adding repeated or unrelated passages makes the input harder to review and can increase processing cost.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{The prototype uses an existing text model through a provider or a local runtime. A selection test checks Arabic and English interpretation, structured output, and response time. The team records the model identifier and settings.}}
+
+\vspace{6bp}
+
+\FypOutline{FYPSub2_2_1}{2}{12}{19}{\hspace*{30bp}2.2.1 }{Clinical Use and Limitations}
+
+{\leftskip=12bp\FypBody{A model may help extract a finding from a note, organize possible explanations, or express a checked summary in clear language. Research on medical question answering has also examined model answers for clinical aspects beyond question accuracy~\cite{singhal}. A fluent answer can still reverse a negation, confuse the dates of two observations, or attribute a claim to a passage that only mentions the topic.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{Consider a record in which a symptom is denied in the current note and documented as present in an earlier note. Both entries can be valid for their times. The review should retain the time and source of each observation. Showing the underlying information helps the physician assess a suggestion and reduces the work required to verify it. Research on automation bias identifies verification difficulty as a concern when users rely on decision support~\cite{bias}.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSub2_2_2}{2}{12}{19}{\hspace*{30bp}2.2.2 }{Prompt Engineering and Structured Outputs}
+
+{\leftskip=12bp\FypBody{A prompt gives the model the task, the permitted inputs, and the format of the result. A short prompt for this project identifies the role, tells the model which evidence it can use, and defines how to express a missing fact. A few-shot prompt also includes a small set of examples that demonstrate the transformation expected for the real input~\cite{brown}. For example, a prompt can show how an explicit denial differs from a symptom absent from the record.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{An example instruction to the case preparation role is to extract whether a symptom is present, denied, or unknown and return the identifier of the note that supports the result. If note N01 records that the patient denies dizziness, a suitable output has the symptom “dizziness”, status “denied”, and source “N01”. If a note never mentions dizziness, the status is “unknown”. Separating these two cases protects later steps from treating an omission as a finding.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{A structured output follows a constrained form such as a JSON object. JSON Schema defines the fields and permitted values. Pydantic can validate Python data against declared types and constraints, and LangChain provides structured output interfaces for model responses~\cite{schema,pydantic,structured}. A valid object might contain \textit{case\_version}, \textit{finding\_id}, \textit{status}, and \textit{source\_id}. The Python application can reject a missing identifier or an unexpected value before passing the object to another node.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{Schema validation and evidence checking address different questions. The schema can determine whether “denied” is an allowed value. The check against the note determines whether the value is correct for this case. The workflow therefore validates structure first and retains a separate stage for meaning, source support, and applicability. Instructions and retrieved documents use separate fields so that text retrieved from a reference stays in the role of evidence.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{Fine-tuning adapts a model using additional training examples. Low-rank adaptation (LoRA) is a parameter-efficient approach~\cite{lora}. The team can consider adaptation after identifying a persistent failure and obtaining suitable training and test examples.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSec2_3}{1}{12}{21}{\hspace*{12bp}\bfseries 2.3 }{Agents and Agentic Workflows}
+
+{\leftskip=12bp\FypBody{An agent is a component that carries out a task by interpreting its inputs, using permitted tools where needed, and returning an output. A tool is a callable function with a defined purpose, such as searching an index or looking up a record. Research such as ReAct illustrates how a language model can use observations from actions in later steps~\cite{react}. The project uses the idea of obtaining and recording evidence through defined operations within a controlled workflow.}}
+
+\vspace{6bp}
+
+\FypOutline{FYPSub2_3_1}{2}{12}{19}{\hspace*{30bp}2.3.1 }{Agents, Tools, and Multi-Agent Systems}
+
+{\leftskip=12bp\FypBody{An agent's responsibility is clearer when it owns a specific output. For example, the retrieval agent receives a query and returns evidence passages with source identifiers. A tool within that agent can search the reference index and return candidate passages. The differential diagnosis agent then receives selected case facts and eligible passages and produces suggestions for review. Preparing the evidence bundle and using the bundle to assess explanations are separate responsibilities.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{In a multi-agent system, a workflow coordinates these outputs so that each step receives only the state required for its task. Agents may run independently when their inputs and responsibilities allow it. The case preparation agent produces a case snapshot. The risk review agent can read the relevant measurements once that snapshot is ready, while retrieval and diagnostic work proceed on their own inputs. The evidence verification agent then checks the findings and their source links before the review summary is presented.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{AlYousef and colleagues studied multi-agent design patterns in healthcare~\cite{imsa}. The same team described a hospital front-desk workflow in its graduation report. The conference study provides a nearby example of examining the organization of agents as a design choice. For physician review, this project defines tasks around traceable case data, clinical evidence, and clinician decisions. Each task needs criteria appropriate to the information that it receives and produces.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSub2_3_2}{2}{12}{19}{\hspace*{30bp}2.3.2 }{Workflow Coordination and Human Review}
+
+{\leftskip=12bp\FypBody{A workflow describes the permitted order of actions and the data passed between them. In LangGraph, a graph can contain nodes that read and write a shared state, with edges that determine which node runs next. A conditional edge can redirect work based on an outcome. LangGraph also supports persisting state so that an execution can be resumed or inspected~\cite{langgraph,persistence}. LangChain supplies components for tool calls, retrieval, and model responses used inside those nodes~\cite{structured,lc_retrieval}.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{The proposed review identifies which version of a case each output belongs to. In Figure 2.1, a note is updated during a review. The update creates a new case version. Affected outputs are checked against the corrected information, and the revised summary retains the source links that apply to its version. The physician can see what changed between reviews.}}
+
+\vspace{6bp}
+
+\FypIllustration{FYPFig_review}{Updating a case during physician review}{review.pdf}{408.00bp}{104.91bp}
+
+{\leftskip=12bp\FypBody{Human review occurs both when the physician supplies additional information and when the physician evaluates the summary. If a detail needed for a check is missing, the interface can show the missing item and allow the physician to supply it if available. The workflow can keep track of findings that are already supported while making any unresolved item visible.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSec2_4}{1}{12}{21}{\hspace*{12bp}\bfseries 2.4 }{Retrieval-Augmented Generation (RAG)}
+
+{\leftskip=12bp\FypBody{Retrieval-augmented generation combines retrieving information from a collection with generating text conditioned on that information~\cite{rag}. Here the case provides patient facts, and passages from selected clinical references supply knowledge against which suggestions can be checked.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{Figure 2.2 shows preparation of the reference index and its use at review time. A query retrieves candidate passages. Selected passages and source information accompany the task that produces the draft summary.}}
+
+\vspace{6bp}
+
+\FypIllustration{FYPFig_rag}{Preparing the evidence index and retrieving passages for a case}{rag.pdf}{408.00bp}{125.90bp}
+
+\FypOutline{FYPSub2_4_1}{2}{12}{19}{\hspace*{30bp}2.4.1 }{Chunking, Embeddings, and Indexing}
+
+{\leftskip=12bp\FypBody{Chunking divides a document into passages that can be searched and read independently. A simple approach splits on headings and paragraphs and keeps information needed to interpret a recommendation with its conditions. A small overlap may help when a sentence spans two passages, but keeping too much overlap can repeat almost identical results. Each chunk keeps a document identifier, version, and section or page.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{An embedding represents a text passage as a vector. A dense retriever can compare the query vector with stored passage vectors, which helps when two phrases share meaning but use different words~\cite{dpr}. A lexical method such as BM25 ranks passages from their terms and occurrence patterns~\cite{bm25}. The proposed starting comparison uses a lexical baseline and a small local dense index. Faiss is a library for vector similarity search, and BGE-M3 is a candidate embedding model for experiments across Arabic and English~\cite{faiss,bge}.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSub2_4_2}{2}{12}{19}{\hspace*{30bp}2.4.2 }{Evidence Retrieval and Source Attribution}
+
+{\leftskip=12bp\FypBody{A search for “time of symptom onset” may retrieve a passage on documenting an observation. The score ranks the passage as a candidate. Review of the source and surrounding text establishes whether it addresses the question and applies to the population and setting. Medical RAG research evaluates retrieval configurations on specific question answering tasks~\cite{medrag}. The project tests retrieval on its own examples.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{The evidence bundle should carry the original passage, document title and version, section or page, and a link to the source. It should also show when no eligible passage was found. For example, a document can mention the same symptom while applying only to a different age group. The system can record the passage as a rejected candidate and identify the difference in population.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{The prototype compares lexical and dense retrieval on the same approved documents. A hybrid retriever combines candidate lists, and a reranker reorders hits by relevance. These are options for a documented retrieval problem. A larger shared environment could store vectors in PostgreSQL with pgvector. Recording the collection, settings, and query makes a retrieval reproducible~\cite{lc_retrieval,pgvector}.}}
+
+\vspace{6bp}
+
+\FypOutline{FYPSub2_4_3}{2}{12}{19}{\hspace*{30bp}2.4.3 }{Multimodal RAG}
+
+{\leftskip=12bp\FypBody{Multimodal retrieval can search or use evidence represented as images as well as text. MuRAG illustrates this idea for open question answering with textual and visual sources~\cite{murag}. VisRAG and ColPali offer related research directions for retrieving visually structured documents~\cite{visrag,colpali}. Processing a written radiology report as text is part of the present scope. Reasoning directly over the image, video, or waveform requires a separate data path and evaluation.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{Optical character recognition (OCR) can extract visible text from a scan of a report. Tesseract is a possible OCR tool~\cite{ocr}. Its output can be checked against the scanned page before the text is used, particularly for values, units, and negation. Digital Imaging and Communications in Medicine (DICOM) is a standard used to represent medical imaging information~\cite{dicom}. Direct handling of DICOM studies remains an extension distinct from text extraction.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSec2_5}{1}{12}{21}{\hspace*{12bp}\bfseries 2.5 }{Clinical Data and Language}
+
+{\leftskip=12bp\FypBody{The data model accepts notes, measurements, and written reports. Preparation assigns a common format with the original text or value, source identifier, time when known, and case version. Later agents and the physician can then refer to the same facts.}}
+
+\vspace{6bp}
+
+\FypOutline{FYPSub2_5_1}{2}{12}{19}{\hspace*{30bp}2.5.1 }{Electronic Health Records (EHRs)}
+
+{\leftskip=12bp\FypBody{An electronic health record can contain structured observations alongside free-text notes and reports. An observation such as a pulse reading has several properties, including what was measured, the value, its unit, and its effective time. Health Level Seven's Fast Healthcare Interoperability Resources (FHIR) specification provides an Observation resource for measurements and assessments, a DiagnosticReport resource for reports and results, and a Provenance resource for information about their origin~\cite{fhir_obs,fhir_report,fhir_prov}.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{The prototype can begin with synthetic JSON and CSV files and written notes. A limited adapter can later map selected fields to FHIR R4 and use the Unified Code for Units of Measure (UCUM) for standardized units where possible~\cite{ucum}. Logical Observation Identifiers Names and Codes (LOINC) can identify a measurement or test when an appropriate code has been verified~\cite{loinc}. Figure 2.3 shows the distinction between the source fields and the prepared facts for a simulated record.}}
+
+\vspace{6bp}
+
+\FypIllustration{FYPFig_record}{Preparing case facts from a measurement and a written note}{record.pdf}{408.00bp}{112.20bp}
+
+{\leftskip=12bp\FypBody{Missing values retain a reason when known. An older measurement stays separate from an updated result. Storing both original and normalized values makes changes in unit or time traceable.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSub2_5_2}{2}{12}{19}{\hspace*{30bp}2.5.2 }{Clinical Text and Multilingual Inputs}
+
+{\leftskip=12bp\FypBody{The proposed prototype uses one structured format internally and allows case notes and physician review in Arabic or English. The original note and its language tag are stored alongside any normalized representation. Language tags such as \textit{ar} and \textit{en} can follow the conventions in BCP 47, and the presentation layer can use the Unicode bidirectional algorithm when Arabic text appears next to numbers, codes, or English terms~\cite{bcp47,bidi}.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{An example Arabic note records a denial of dizziness using the wording «\FypAR{لا يوجد دوار}». The prepared fact has the English key \textit{dizziness} and a status of \textit{denied}. The source text remains available when the physician reads the case in either language. A second case in which dizziness is unmentioned gets an \textit{unknown} status. The same distinction must be preserved if the user changes the display language.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{A query can be sent to a multilingual embedding index in its original language. For references available in English, a derived English query can be evaluated alongside the original query~\cite{bge}. The original query, derived query, and the exact passage remain linked so it is possible to see what produced a hit. A translated explanation can be shown for convenience while leaving the original evidence available for inspection.}}
+
+\vspace{6bp}
+
+\FypReportTableStart{FYPTab_language}{Checks for Arabic and English case inputs}
+\begin{tabular}{>{\raggedright\arraybackslash}p{145bp}>{\raggedright\arraybackslash}p{243bp}}
+\hline\rowcolor{FypTableHead} \textbf{Input example} & \textbf{Information preserved}\tabularnewline\hline
+A note denies a symptom & Record denied and retain the original note.\tabularnewline\hline
+Arabic text with a numeric reading & Preserve the value, unit, and recorded time.\tabularnewline\hline
+An Arabic query retrieves an English passage & Keep the source passage and link the query to the passage.\tabularnewline\hline
+\end{tabular}\par\end{minipage}\par\vspace{6bp}
+
+{\leftskip=12bp\FypBody{A bilingual test can compare the structured values recovered from two equivalent notes and inspect changes in negation, time, and units. It can also check an Arabic input containing an English lab abbreviation. The expected values and source links give the team observable criteria for judging consistency across languages.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSec2_6}{1}{12}{21}{\hspace*{12bp}\bfseries 2.6 }{Explainable Artificial Intelligence (XAI)}
+
+{\leftskip=12bp\FypBody{Explainable artificial intelligence concerns how a system communicates the basis of an output to a person. NIST's XAI principles describe the importance of an explanation, its meaning for the intended user, accuracy about the basis of the output, and awareness of limits~\cite{nist}. In this framework the physician needs to see the case facts and references that a finding relies on, and what still needs verification.}}
+
+\vspace{6bp}
+
+\FypOutline{FYPSub2_6_1}{2}{12}{19}{\hspace*{30bp}2.6.1 }{Traceability, Uncertainty, and Verification}
+
+{\leftskip=12bp\FypBody{Traceability connects a claim to the evidence that was available when it was produced. A case fact has a source and version. A reference passage has a document identifier and a location. In the review summary each suggestion can expose those links, the reason the passage applies, and any contrary or missing information. The physician can inspect these items without relying on a free-form explanation generated from memory.}}
+
+\vspace{6bp}
+
+\FypIllustration{FYPFig_trace}{Tracing a time-limited statement to its source}{trace.pdf}{408.00bp}{111.62bp}
+
+{\leftskip=12bp\FypBody{Verification can first check that a cited identifier actually exists and belongs to the current case or reference set. A further check considers whether the case facts and the wording of the reference support the statement. For example, the text “no dizziness at 09:00” can support a time-limited statement about what was documented. A statement covering the whole day requires additional information. Recording the scope of support makes uncertainty visible and keeps the final summary tied to observable evidence.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{For the risk branch, an explanation can show the observed values and time, the configured check or tool and its version, and any unmet precondition. If an input is missing, the summary identifies the missing field and marks that check as unavailable. An evidence-supported suggestion and an early warning indicator remain identifiable as different outputs in the review.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSec2_7}{1}{12}{21}{\hspace*{12bp}\bfseries 2.7 }{Prototype Tools and Evaluation Concepts}
+
+\FypOutline{FYPSub2_7_1}{2}{12}{19}{\hspace*{30bp}2.7.1 }{Development and Integration Tools}
+
+{\leftskip=12bp\FypBody{The initial stack aims to keep the prototype easy to build and test using simulated cases. Python is the proposed implementation language. Python types and Pydantic models describe the data structures, TypedDict is an option for graph state, and JSON Schema describes exchanges. LangGraph coordinates nodes and updates, and LangChain supplies the calls that each node can use~\cite{python,pydantic,schema,langgraph,structured}. The same application can use a model through a local or hosted interface after the model and settings have been tested.}}
+
+\vspace{6bp}
+
+\FypReportTableStart{FYPTab_tools}{Proposed development tools and candidate extensions}
+\begin{tabular}{>{\raggedright\arraybackslash}p{85bp}>{\raggedright\arraybackslash}p{146bp}>{\raggedright\arraybackslash}p{147bp}}
+\hline\rowcolor{FypTableHead} \textbf{Area} & \textbf{Starting choice} & \textbf{Option after review}\tabularnewline\hline
+Workflow & Python, LangGraph, LangChain & Provider or local model after bilingual testing\tabularnewline\hline
+Data contracts & Pydantic, JSON Schema, UTF-8 JSON & FHIR R4 adapter and standardized codes\tabularnewline\hline
+Evidence search & Lexical baseline and local Faiss & BGE-M3, hybrid search, reranking, pgvector\tabularnewline\hline
+Storage and UI & JSON or SQLite, Streamlit trial & PostgreSQL, FastAPI, separate front end\tabularnewline\hline
+Testing & pytest and human evidence checks & Synthea, LangSmith, RAGAs\tabularnewline\hline
+\end{tabular}\par\end{minipage}\par\vspace{6bp}
+
+{\leftskip=12bp\FypBody{Python's SQLite interface or local JSON files can record test inputs, case versions, and evidence references. Streamlit is a candidate for a small review interface. FastAPI with a separate front end is an option if data exchange and interface work need independent services. TypeScript could serve that front end, while SQL would query a database such as SQLite or PostgreSQL~\cite{sqlite,streamlit,fastapi,pgvector}.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{Integration choices depend on the tests. LangSmith can help inspect runs on simulated cases. The Model Context Protocol (MCP) becomes useful if a separate tool or resource service needs a standard interface~\cite{langsmith,mcp}. Locally defined tool functions are sufficient for the first workflow. The documentation should record the model, corpus, prompts, dependencies, and case fixtures used in each measured run.}}
+
+\vspace{6bp}
+
+\FypContinuation
+
+\FypOutline{FYPSub2_7_2}{2}{12}{19}{\hspace*{30bp}2.7.2 }{Evaluation Concepts}
+
+{\leftskip=12bp\FypBody{Evaluation should be tied to a specific output. For data preparation, the expected result is a set of case facts with the correct value, status, source, and time when known. A small collection of simulated cases with expected facts is suitable for this initial check. Parameterized tests in pytest can apply the same checks to cases with correct, missing, conflicting, and updated data. Synthea is another source of synthetic records if the team needs a larger set or examples in a common export format~\cite{pytest,synthea}.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{For retrieval, recall at a chosen depth compares the number of relevant passages found among the first results with the relevant passages assigned to the test question. For example, if two passages were marked relevant and one is found in the first five, recall at five is one half on that question. A source-checking measure can count supported claims among all claims reviewed, with partial support, contradiction, and unresolved cases kept visible. Automated RAG measures such as RAGAs can supplement a human evidence check when their outputs are compared against the same reference judgments~\cite{ragas}.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{The project can also measure whether the risk review identifies prelabelled indicators in simulated cases, whether Arabic and English inputs produce equivalent structured facts, and whether a corrected case yields an updated summary. Runtime can be recorded separately for the early alert and the completed review. A fair comparison uses the same cases, evidence versions, and success definitions, and reports how many examples were evaluable.}}
+
+\vspace{6bp}
+
+{\leftskip=12bp\FypBody{These measures assess the proposed prototype in the conditions described. Evaluation involving clinical decision-making with real patients would need a distinct study design and attention to workflow and human factors, as discussed in DECIDE-AI~\cite{decide}. The system design chapter will place these concepts in the project's evaluation plan.}}
+
+\vspace{6bp}
