@@ -7,6 +7,7 @@
 | [design/](design/) | التصميم المقترح، ومسؤوليات الوكلاء، والأدوات المرشحة، وشرح الرسم. |
 | [design/figures/](design/figures/) | رسوم التقرير ومخطط الوكلاء المستقل بصيغ SVG وPDF وPNG حسب استعمال كل رسم. |
 | [research/](research/) | سجلات التحقق وخريطة الأدبيات والمصفوفة البحثية. يأتي ترقيم الاقتباس في التقرير من [سجل التقرير الجاري](report/6165Fyp1_Reference_Register.csv). |
+| [history/archives/](history/archives/) | الإصدارات المبكرة وحزمة تدقيق الأدبيات وتصحيح R2 وتحليل القوالب. |
 | [history/poster/](history/poster/) | البوستر المعتمد في PowerPoint وPDF. |
 | [releases/](releases/) | حزم Word وPDF ومصدر XeLaTeX وما يصاحبها من ملفات مع أسماء الفصول وتاريخ الإصدار. |
 | [PROJECT_STATUS.md](PROJECT_STATUS.md) | ما اكتمل في التقرير وموضع استئناف العمل. |
