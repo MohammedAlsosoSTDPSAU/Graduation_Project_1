@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="46.28571mm" viewBox="0 0 1400 360" role="img" aria-labelledby="title description">
+<title id="title">Updating a case during physician review</title>
+<desc id="description">An incomplete case at version one receives a physician update. The revised case is version two. The affected outputs are checked against the new information.</desc>
+<defs><marker id="end" viewBox="0 0 16 14" markerWidth="16" markerHeight="14" refX="15" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 16 7 L 0 14 Z" fill="#4E6590"/></marker></defs>
+<rect width="1400" height="360" fill="white"/>
+<path d="M 407 142 L 515 142" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" />
+<path d="M 884 142 L 990 142" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" />
+<path d="M 1175 207 L 1175 272 L 1000 272" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="9 9"/>
+<rect x="34" y="74" width="373" height="133" rx="17" fill="#ECF3FC" stroke="#839AB1" stroke-width="2.7"/>
+<text x="220.5" y="116" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Case version 1</text>
+<text x="220.5" y="155" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Onset is unknown</text>
+<rect x="515" y="74" width="369" height="133" rx="17" fill="#FFF3DD" stroke="#839AB1" stroke-width="2.7"/>
+<text x="699.5" y="116" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Physician adds onset</text>
+<text x="699.5" y="155" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">New dated case fact</text>
+<rect x="990" y="74" width="375" height="133" rx="17" fill="#E7F4F4" stroke="#839AB1" stroke-width="2.7"/>
+<text x="1177.5" y="116" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Case version 2</text>
+<text x="1177.5" y="155" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Onset is now recorded</text>
+<rect x="460" y="232" width="540" height="81" rx="17" fill="#E8F5EF" stroke="#839AB1" stroke-width="2.7"/>
+<text x="730" y="283" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Recheck affected outputs</text>
+</svg>

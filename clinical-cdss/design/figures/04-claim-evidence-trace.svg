@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="49.24286mm" viewBox="0 0 1400 383" role="img" aria-labelledby="title description">
+<title id="title">Evidence trace for a time-limited statement</title>
+<desc id="description">The dated note and an illustrative scope check support a time-limited statement. The status at later times is unknown.</desc>
+<defs><marker id="end" viewBox="0 0 16 14" markerWidth="16" markerHeight="14" refX="15" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 16 7 L 0 14 Z" fill="#4E6590"/></marker></defs>
+<rect width="1400" height="383" fill="white"/>
+<path d="M 495 98 L 583 98 L 583 149 L 666 149" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" />
+<path d="M 495 258 L 583 258 L 583 203 L 666 203" fill="none" stroke="#4E6590" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#end)" />
+<rect x="25" y="34" width="470" height="126" rx="17" fill="#ECF3FC" stroke="#839AB1" stroke-width="2.7"/>
+<text x="260.0" y="76" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Case fact N01</text>
+<text x="260.0" y="115" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Dizziness denied at 09:00</text>
+<rect x="25" y="196" width="470" height="126" rx="17" fill="#FFF3DD" stroke="#839AB1" stroke-width="2.7"/>
+<text x="260.0" y="238" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#192D42">Scope check</text>
+<text x="260.0" y="277" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="400" fill="#43596E">Use the recorded time only</text>
+<rect x="666" y="77" width="705" height="220" rx="17" fill="#E8F5EF" stroke="#839AB1" stroke-width="2.7"/>
+<text x="700" y="132" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="36" font-weight="700" fill="#192D42">Statement supported by the note</text>
+<text x="700" y="185" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="400" fill="#192D42">Dizziness was denied at 09:00.</text>
+<text x="700" y="245" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="400" fill="#43596E">Later status remains unknown.</text>
+<text x="27" y="365" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="28" font-weight="400" fill="#43596E">Illustrative evidence check</text>
+</svg>

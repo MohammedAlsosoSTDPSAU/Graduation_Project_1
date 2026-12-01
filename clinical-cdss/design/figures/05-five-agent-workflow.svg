@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="149.311475mm"
+     viewBox="0 0 1220 1012" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Multi-Agent Clinical Decision Support Workflow</title>
+  <desc id="figure-description">
+    Case Preparation sends context to Evidence Retrieval, case facts to Differential Diagnosis,
+    and measurements to Risk Review. Evidence Retrieval uses clinical references and sends
+    evidence passages to Differential Diagnosis. An optional focused query goes back to
+    Evidence Retrieval. Diagnostic suggestions and risk findings go to Evidence Verification,
+    which sends a summary to the physician. Risk Review can also send an early alert.
+    The physician can supply new or corrected case data.
+  </desc>
+
+  <defs>
+    <marker id="arrow-main" markerWidth="12" markerHeight="12" refX="11" refY="6"
+            orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0.5 L 11 6 L 0 11.5 Z" fill="#42566B"/>
+    </marker>
+    <marker id="arrow-feedback" markerWidth="12" markerHeight="12" refX="11" refY="6"
+            orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0.5 L 11 6 L 0 11.5 Z" fill="#4E6B8B"/>
+    </marker>
+    <marker id="arrow-alert" markerWidth="12" markerHeight="12" refX="11" refY="6"
+            orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0.5 L 11 6 L 0 11.5 Z" fill="#916020"/>
+    </marker>
+  </defs>
+
+  <rect width="1220" height="1012" fill="#FFFFFF"/>
+  <text x="610" y="54" text-anchor="middle" fill="#152841" font-size="37" font-weight="700"
+        font-family="Liberation Sans, Arial, sans-serif">Multi-Agent Clinical Decision Support Workflow</text>
+
+  <g id="cdss-boundary">
+    <rect x="242" y="180" width="801" height="664" rx="20"
+          fill="#FAFCFE" stroke="#C5D2DD" stroke-width="1.8"/>
+    <text x="266" y="213" fill="#4D6175" font-size="20" font-weight="700"
+          font-family="Liberation Sans, Arial, sans-serif">CDSS agents</text>
+  </g>
+
+  <g id="main-data-flow" fill="none" stroke="#42566B" stroke-width="2.65"
+     stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-main)">
+    <path id="case-to-preparation" d="M 610 146 V 212"/>
+    <path id="preparation-to-retrieval" d="M 519 290 V 322 Q 519 330 511 330 H 435 Q 427 330 427 338 V 380"/>
+    <path id="preparation-to-diagnosis" d="M 611 290 V 610 Q 611 618 603 618 H 588"/>
+    <path id="preparation-to-risk" d="M 699 290 V 322 Q 699 330 707 330 H 875 Q 883 330 883 338 V 380"/>
+    <path id="references-to-retrieval" d="M 211 420 H 266"/>
+    <path id="retrieval-to-diagnosis" d="M 370 459 V 578"/>
+    <path id="diagnosis-to-verification" d="M 427 657 V 700 Q 427 708 435 708 H 525 Q 533 708 533 716 V 733"/>
+    <path id="risk-to-verification" d="M 883 459 V 700 Q 883 708 875 708 H 698 Q 690 708 690 716 V 733"/>
+    <path id="verification-to-physician" d="M 610 811 V 925"/>
+  </g>
+
+  <g id="conditional-data-flow" fill="none" stroke-width="2.45" stroke-dasharray="7 7"
+     stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#4E6B8B" marker-end="url(#arrow-feedback)">
+      <path id="diagnosis-to-retrieval" d="M 490 578 V 459"/>
+      <path id="physician-to-case" d="M 461 955 H 37 Q 27 955 27 945 V 128 Q 27 118 37 118 H 474"/>
+    </g>
+    <path id="risk-to-physician" stroke="#916020" marker-end="url(#arrow-alert)"
+          d="M 1028 420 H 1147 Q 1157 420 1157 430 V 945 Q 1157 955 1147 955 H 759"/>
+  </g>
+
+  <g id="workflow-inputs-and-output" font-family="Liberation Sans, Arial, sans-serif"
+     font-weight="700" fill="#172B43" text-anchor="middle">
+    <g id="case-data">
+      <rect x="474" y="91" width="272" height="55" rx="15"
+            fill="#F2F6FB" stroke="#8499AE" stroke-width="2"/>
+      <text x="610" y="127" font-size="25">Case Data</text>
+    </g>
+    <g id="clinical-references">
+      <rect x="49" y="382" width="162" height="75" rx="13"
+            fill="#FFFFFF" stroke="#94A4B2" stroke-width="2"/>
+      <text x="130" y="415" font-size="23">Clinical<tspan x="130" dy="25">References</tspan></text>
+    </g>
+    <g id="physician-review">
+      <rect x="461" y="925" width="298" height="61" rx="16"
+            fill="#EAF0F7" stroke="#748AA1" stroke-width="2.2"/>
+      <text x="610" y="965" font-size="27">Physician Review</text>
+    </g>
+  </g>
+
+  <g id="agents" font-family="Liberation Sans, Arial, sans-serif" font-size="26"
+     font-weight="700" fill="#172B43" text-anchor="middle" stroke-width="2.2">
+    <g id="case-preparation-agent">
+      <rect x="452" y="212" width="316" height="78" rx="14" fill="#EDF4FF" stroke="#7697C7"/>
+      <text x="610" y="246">Case Preparation<tspan x="610" dy="28">Agent</tspan></text>
+    </g>
+    <g id="clinical-evidence-retrieval-agent">
+      <rect x="266" y="380" width="322" height="79" rx="14" fill="#E8F7F4" stroke="#589A91"/>
+      <text x="427" y="414">Clinical Evidence<tspan x="427" dy="28">Retrieval Agent</tspan></text>
+    </g>
+    <g id="clinical-risk-review-agent">
+      <rect x="738" y="380" width="290" height="79" rx="14" fill="#FFF4E1" stroke="#BA904D"/>
+      <text x="883" y="414">Clinical Risk Review<tspan x="883" dy="28">Agent</tspan></text>
+    </g>
+    <g id="differential-diagnosis-agent">
+      <rect x="266" y="578" width="322" height="79" rx="14" fill="#F2EEFA" stroke="#9982BA"/>
+      <text x="427" y="612">Differential Diagnosis<tspan x="427" dy="28">Agent</tspan></text>
+    </g>
+    <g id="evidence-verification-agent">
+      <rect x="457" y="733" width="306" height="78" rx="14" fill="#EAF6EE" stroke="#729D84"/>
+      <text x="610" y="767">Evidence Verification<tspan x="610" dy="28">Agent</tspan></text>
+    </g>
+  </g>
+
+  <g id="main-flow-labels" font-family="Liberation Sans, Arial, sans-serif"
+     font-size="22" fill="#35495F">
+    <text x="440" y="315" text-anchor="middle">Case context</text>
+    <text x="787" y="315" text-anchor="middle">Measurements</text>
+    <text x="627" y="566">Case facts</text>
+    <text x="354" y="512" text-anchor="end">Evidence<tspan x="354" dy="24">passages</tspan></text>
+    <text x="446" y="689">Diagnostic suggestions</text>
+    <text x="786" y="689" text-anchor="middle">Risk findings</text>
+    <text x="629" y="884">Review summary</text>
+  </g>
+
+  <g id="conditional-flow-labels" font-family="Liberation Sans, Arial, sans-serif" font-size="21">
+    <text x="250" y="102" fill="#46627F" text-anchor="middle">New or corrected case data</text>
+    <text x="506" y="499" fill="#46627F">Focused<tspan x="506" dy="23">query</tspan><tspan x="506" dy="21" font-size="18">(if needed)</tspan></text>
+    <text x="955" y="939" fill="#80531C" text-anchor="middle">Early alert (if indicated)</text>
+  </g>
+</svg>
