@@ -1,9 +1,9 @@
 # PSAU Graduation Project I
-Section **6165**, project **4**, report cover date **2026/11**. Chapters 1–3 edition **2026/12/01**.
+Section **6165**, project **4**, report cover date **2026/11**. Concise Chapters 2 and 3 edition **2026/12/01**.
 
-Chapters 1–3 contain the introduction, background, and literature review. Chapter 4 includes the approved workflow figure in section 4.2.1. The bibliography is in references.tex.
+Chapters 1–3 contain the introduction, background, and literature review. Section 4.2 of Chapter 4 introduces the proposed workflow, the early-alert path, and case revisions.
 
-This is a complete native XeLaTeX source. Start from mainpage.tex. The cover files contain the editable title pages and bilingual institutional text. The logo is the sole artwork. The front matter, contents, lists, and chapters each have their own TeX inputs.
+This is the complete XeLaTeX source. Start from `mainpage.tex`. The front matter, contents, lists, and chapters have separate TeX inputs. The package includes the institutional logo and five vector figures.
 
 ## Compile
 
@@ -25,8 +25,9 @@ Run XeLaTeX again if the log requests a rerun. Rename the final mainpage.pdf to 
 | chapters/chapter1.tex | Introduction, project purpose, and overview. |
 | chapters/chapter2.tex | Background concepts, examples, tables, and figures. |
 | chapters/chapter3.tex | Literature review, comparison table, and design implications. |
-| chapters/chapter4.tex and chapters/chapter5.tex | Report structure and the approved workflow figure in Chapter 4. |
+| chapters/chapter4.tex and chapters/chapter5.tex | Sections for design and conclusion. Chapter 4 includes the proposed workflow figure. |
 | Figures/ | University logo and vector figures used in the report. |
 | references.tex | Numbered sources cited in the report. Cite a source by its bibliography key. |
+| appendix_sources.tex | Sources retained for technical options and later evaluation. |
 | report-style.tex | Page, type, and layout settings. |
 | mainpage.tex | Document order, references and appendices. |

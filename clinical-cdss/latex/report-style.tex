@@ -1,6 +1,7 @@
 \documentclass[12pt,letterpaper]{report}
 \usepackage[letterpaper,left=90bp,right=90bp,top=27bp,bottom=72bp,footskip=33.6bp]{geometry}
 \usepackage{graphicx}
+\usepackage{needspace}
 \usepackage{eso-pic}
 \usepackage[table]{xcolor}
 \usepackage{fontspec}
@@ -82,3 +83,18 @@
   \fontsize{11bp}{15bp}\selectfont\textbf{Table \thetable}\quad #2\par\vspace{4bp}
   \setlength{\tabcolsep}{5bp}\renewcommand{\arraystretch}{1.16}
   \arrayrulecolor{FypTableRule}}
+
+% Concise body hierarchy for Background Information and Literature Review.
+\newcommand{\FypCompactHead}[6]{%
+  \Needspace{64bp}%
+  \ifcase#2\refstepcounter{chapter}\or\refstepcounter{section}\or
+  \refstepcounter{subsection}\or\refstepcounter{subsubsection}\fi
+  \vspace{#4bp}\FypMark{#1}{#2}{#6}%
+  {\leftskip=#3bp\fontsize{12bp}{18.5bp}\selectfont
+   \noindent\strut\bfseries #5#6\par}\nobreak\vspace{2bp}}
+\newcommand{\FypCompactText}[2]{%
+  {\leftskip=#1bp\fontsize{12bp}{17.6bp}\selectfont
+  \noindent #2\par}\vspace{4bp}}
+\newcommand{\FypCompactBullet}[2]{%
+  {\leftskip=\dimexpr#1bp+12bp\relax\fontsize{12bp}{17.6bp}\selectfont
+  \noindent\llap{\textbullet\hspace{6bp}}#2\par}\vspace{3bp}}
